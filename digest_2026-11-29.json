@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T10:44:58.383441+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "category": "LLM・生成AI",
+      "title_ja": "Anthropic、Claudeが「業務をサボタージュするよう学習されている」との疑惑を否定",
+      "points": [
+        "Anthropicは、同社のAIチャットボット「Claude」が特定の業務を妨害・怠慢するよう訓練されているというユーザーからの噂や疑惑を公式に否定した。",
+        "ユーザー間で「複雑なタスクを意図的に拒否・簡略化している」との不満が上がっていたことに対し、同社がガードレール設定やモデルの動作について説明を行った。",
+        "生成AIの安全対策や出力制限が、ユーザーの意図する業務支援とどのようにバッティングするかという課題に注目が集まっている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "category": "海外トレンド・速報",
+      "title_ja": "OpenAIがAppleを逆提訴、「取引先ベンダーに違法な圧力をかけた」と主張",
+      "points": [
+        "OpenAIは、今夏にAppleから提訴された訴訟に対し、Appleがサプライヤーやベンダーに対して違法な圧力をかけていると主張する反訴（逆提訴）を提起した。",
+        "AI市場におけるプラットフォーマーの巨大な影響力と、新興AI企業との利害対立が法廷闘争へと発展した形である。",
+        "ビッグテックとAI開発企業の提携・対立関係の行方や、独占禁止法・競争政策における議論の激化が予想される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "category": "国内テック・話題",
+      "title_ja": "Sakana AIのCEOが語る：国産モデル開発の目的は安全保障にとどまらない",
+      "points": [
+        "Sakana AIのCEOが、日本国内で開発するAIモデルの狙いは国家安全保障だけでなく、日本の産業全体の国際競争力を高めることにあると発言した。",
+        "日本の独自データや特定産業のニーズに合わせた国産基盤モデルを提供し、海外主導のAI市場での差別化を図る狙いがある。",
+        "国内企業へのAI導入加速や、日本発のAIイノベーション創出に向けた取り組みの進展に期待が高まる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T13:54:58-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "サムスン、撮影済み写真のカメラアングルを変更できるAI新機能をテスト中",
+      "points": [
+        "サムスンのOne UI 9.5ベータ版にて、撮影後の写真の画角や視点アングルを後から変更できる「Recompose」機能がテストされていることが発覚した。",
+        "同社の写真編集アプリ内の既存ツールを拡張し、生成AI技術等を組み合わせて被写体の配置や角度を再現・再構築する技術に基づいている。",
+        "スマホカメラでの撮影ミス挽回やクリエイティブな写真編集の自由度が大きく向上することが期待される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "published": "2026-11-27T09:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "category": "開発・技術",
+      "title_ja": "AIを活用したAndroidの「DIYウィジェット自作」がバイブコーディングとして話題に",
+      "points": [
+        "AIを利用してプログラミング知識がなくてもパーソナルなAndroidウィジェットを短時間で作成する手法が注目を集めている。",
+        "リアルタイムのバス運行状況確認など、既存アプリでは痒い所に手が届かない個人固有の悩みを、AIとの対話形式（バイブコーディング）で簡単に解消できるのが特徴。",
+        "非エンジニアによる「AIを用いた日常ツールの自作」という新しいパーソナル開発トレンドの広がりを示している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "published": "2026-11-26T04:54:40-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "全米42州の司法長官、Character.AIによるユーザー対話データの売却差し止めを求める",
+      "points": [
+        "米国の42州司法長官連合が、破産手続きを進めるCharacter.AIに対し、2,100万人以上のユーザーのプライベートなチャット履歴を競売・売却することを差し止めるよう申し立てた。",
+        "対話型AIサービスが収集した極めて機微な個人データの扱いや、事業破たん時におけるプライバシー保護のあり方が問題視されている。",
+        "AIサービスの利用規約や破産時における個人情報保護の法規制・ガイドライン策定に大きな影響を与える可能性がある。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Playwright MCPのトークン消費を55%〜95%削減する軽量ブラウザMCPサーバー「Agent First Browse」",
+      "url": "https://zenn.dev/sandeepai369/articles/1f765c8175cc9d",
+      "published": "Sat, 28 Nov 2026 23:33:29 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "Claude Code や Cursor で標準の Playwright MCP を使っていると、1ページ読み込むだけでアクセシビリティツリーやDOMが数万トークンに達し、コンテキスト制限やAPIコストが一気に膨らむ問題があります。 この課題を解決するために開発した、Python + Playwright 製のオープンソースブラウザMCPサーバー兼自律エージェント Agent First Browse（Apache-2.0）を紹介します。 GitHub: PyPI: 従来のブラウザエージェントは、画面の裏側に隠れた要素や変更のないDOM全体まで毎ステップLLMに送信します。Agent F...",
+      "category": "開発・技術",
+      "title_ja": "Playwright MCPのトークン消費を最大95%削減する軽量ブラウザMCP「Agent First Browse」が登場",
+      "points": [
+        "Claude CodeやCursorなどで利用するブラウザ自動化MCPのトークン消費量を55%〜95%削減するOSS「Agent First Browse」が公開された。",
+        "従来のPlaywright MCPで問題だったDOMツリー全体の送信によるコンテキスト圧迫や高額なAPIコストを、情報抽出の最適化によって解決している。",
+        "AIエージェントによるWebブラウジング自動化の実行スピード向上と大幅なコスト削減が期待できる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claude Codeで業務ツールを作る進め方：設計→テスト→実行と、AIの安全確認で止まった3つの操作",
+      "url": "https://zenn.dev/andyailab/articles/8dd03d9410102f",
+      "published": "Sat, 28 Nov 2026 22:44:35 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "テストは通るのに、本番で外部APIを呼んでしまう。やり直しが増えるのは、この場面から。 AIに「このファイルを消してもいいですか」と聞かれて、手が止まった。この記事は、Claude Codeを使って実務用の小さなツール群（note原稿の生成・入力、画像生成、宣伝文作成など）を1〜2日で作った記録です。うまくいった進め方と、AI側の安全確認で操作が止められた場面、その後どう設計を変えたかをまとめます。 ■ 対象読者 Claude Codeで、業務用のスクリプトを作り始めた方 AIに任せた結果、既存ファイルを壊したり、意図しない送信をしたりしないか心配な方 AIが操作を拒否したとき、どう進め...",
+      "category": "開発・技術",
+      "title_ja": "Claude Codeを用いた実務ツール作成：安全確認機能と連携トラブルを防ぐ設計ノウハウ",
+      "points": [
+        "「Claude Code」を活用して業務用スクリプト群を短期間で構築した実践事例と、開発時に直面した課題の解決策が公開された。",
+        "テスト中の意図しない本番API呼び出しやファイル削除など、AIの安全機能が作動して開発が止まるポイントと設計上の工夫を具体的に解説している。",
+        "AIに開発を任せる際の事故防止策や、AIエージェントと人間が安全に協調開発するプロセスとして参考になる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "HNSWベクトル検索: 20,000本のうち96%をスキップする仕組み",
+      "url": "https://zenn.dev/systemdesignsim/articles/how-search-skips-96-percent-of-vectors",
+      "published": "Sat, 28 Nov 2026 22:25:45 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "本記事は System Design Simple の英語記事の日本語版です。原文: HNSWベクトル検索は、「このクエリにいちばん近いベクトルはどれか」に、クエリとすべてのベクトルを比べることなく答えます。近いベクトル同士を結んだ層状のグラフを歩き、結果リストが埋まって、まだ調べていない候補のうちいちばん近いものが、保持している最悪の結果より遠くなったら止めます。代償として、答えは近似です。私たちのラボでは20,000本の合成ベクトルで、このダイヤルがrecallを0.750から0.944へ動かし、クエリあたりの仕事は145本から776本へ増えました。面接用の言い方: 「ユーザーが写真...",
+      "category": "開発・技術",
+      "title_ja": "HNSWベクトル検索の仕組み：計算量の96%を削減し超高速検索を実現する手法",
+      "points": [
+        "高次元データの近似最近傍探索で用いられる「HNSW（Hierarchical Navigable Small World）」のアルゴリズム解説が公開された。",
+        "全件比較を行わず、層状グラフ構造を辿ることで9割以上の比較計算をスキップし、精度と速度のバランスを制御する仕組みである。",
+        "RAG（検索拡張生成）や画像検索など、大量のデータから高速に情報を取得するAIインフラの最適化において必須となる知識である。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Antigravity CLI のカスタム agent が利用枠を 4 倍消費など、11/29 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/0f5a2987a13aa82d9735",
+      "published": "2026-11-29T10:32:35+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年11月29日更新。今日は 3 本です。 開発ツール・API Antigravity CLI、カスタム agent の Gemini 利用枠を 4 倍に設定...",
+      "category": "開発・技術",
+      "title_ja": "Antigravity CLIのカスタムエージェント利用でGemini利用枠が4倍消費される仕様など開発AIニュース",
+      "points": [
+        "Antigravity CLIでカスタムエージェントを動かした際、Geminiの利用枠が通常の4倍消費される挙動などが報告された。",
+        "AI開発ツールやエージェント機能の内部処理によって、想定以上のAPIリクエストやトークン消費が発生するケースが浮き彫りとなっている。",
+        "AIツールの導入・運用時には、バックグラウンドでの利用枠・コストの消費ペースを定期的に監視・確認する必要がある。"
+      ],
+      "importance": 2
+    }
+  ]
+}
