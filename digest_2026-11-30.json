@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T11:18:54.433668+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "category": "海外トレンド・速報",
+      "title_ja": "スマートコンタクトレンズからスマート創傷絆創膏まで、人間に迫るウェアラブル技術の最前線",
+      "points": [
+        "人体の目や皮膚に直接配置する次世代ウェアラブル技術を開発する2つのスタートアップが注目を集めている。",
+        "スマートコンタクトレンズやスマート絆創膏など、従来よりも人体への密着度を高めたエレクトロニクスの実装が進んでいる。",
+        "医療モニタリングや日常のデータ計測の精度が大きく向上し、人体とテクノロジーの融合がさらに加速する可能性がある。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "AIの使い方にご注意：デートを秘密裏に録音・最適化しようとしたヘッジファンドマネージャーの教訓",
+      "points": [
+        "ヘッジファンドマネージャーが恋愛の追求を最適化するため、秘密裏にデートをAIで録音していた事例が話題を呼んでいる。",
+        "個人の人間関係や私生活におけるプライバシー侵害、およびAIの不適切な利用と過剰なデータ収集の懸念が浮き彫りとなった。",
+        "日常生活におけるAI活用の拡大に伴い、倫理的境界線やモラル、法律上のリスクに関する議論の重要性が増している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "category": "海外トレンド・速報",
+      "title_ja": "LovableやReplitのライバルと目されたインドのAI開発スタートアップ「Rocket」が事業停止へ",
+      "points": [
+        "LovableやReplitの競合として期待されていたインドのAIスタートアップ「Rocket」が事業停止を発表した。",
+        "AccelやSalesforce Venturesからの出資を受けていたが、予定されていた資金調達ラウンドのキャンセルにより資金繰りが悪化した。",
+        "生成AI・コーディング支援分野での競争激化と、AIスタートアップにおける過酷な資金調達環境を示している。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T16:43:48-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "NVIDIAのジェンスン・ファンCEO、今週米議会での証言を開始へ",
+      "points": [
+        "NVIDIAのジェンスン・ファンCEOおよび同社法務責任者が、今週米議会の複数委員会で証言を行うことが決定した。",
+        "下院の知能委員会や外交委員会などが非公開セッションも含めて聴聞を実施し、安全保障や市場競争に関する追及が行われる見通し。",
+        "半導体・AI市場を牽引するNVIDIAに対する米政府の規制強化や輸出管理政策に大きな影響を与える注目の動きである。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T13:54:58-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "サムスン、撮影済み写真のカメラアングルを変更できるAI新機能「Recompose」をテスト中",
+      "points": [
+        "サムスンがOne UI 9.5のベータ版にて、撮影済みの写真のアングルを変更できる機能「Recompose」をテストしていることが判明した。",
+        "同社の写真編集アプリ内にある既存ツールを拡張し、生成AIを活用して自然な形で画角を切り替える仕組み。",
+        "モバイル写真の編集・再構築技術が一段と進化し、失敗した構図を後から容易に修復できる新しい写真体験が期待される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "published": "2026-11-27T09:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "AndroidのDIYウィジェット作成：バイブコーディング（気軽なAIプログラミング）で日常の不便を解消",
+      "points": [
+        "AIを活用して自分専用のAndroidウィジェットを手軽に生成・カスタマイズする試みが話題となっている。",
+        "バス到着時刻のリアルタイム表示など、特定アプリを開く手間を省く軽量な機能を自然言語指示で簡単に作成できる。",
+        "ユーザー自らがAIを使ってちょっとした個人用ツールを開発する「バイブコーディング」の普及とUI拡張の可能性を示している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Tech Watch 2026-11-30: エージェントの受け渡しと検証",
+      "url": "https://zenn.dev/laiken/articles/20261130-tech-watch",
+      "published": "Sun, 29 Nov 2026 21:25:11 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 一つのエージェントが計画して、別のモデルが作業する。その切り替えを、別々の会話にせず同じ文脈の中で行うという話が気になった。担当者を増やすことと、担当するモデルを替えることは、どこが決定的に違うのだろう。 Carbon, Hydrogen, Neon, Oh My! Antigravity の Orchestrator は、計画役の大きなモデルと実行役の小さなモデルを、単一のエージェントの文脈内で切り替える。 実行役が検査の失敗などで行き詰まると、計画役に制御を戻して計画を更新できる。 Communicating...",
+      "category": "開発・技術",
+      "title_ja": "AIエージェント間の文脈受け渡しと検証：Antigravityにおける計画モデルと実行モデルの連携設計",
+      "points": [
+        "単一の会話文脈内で計画を担当する大型モデルと実行を担当する小型モデルを動的に切り替えるエージェント設計手法が紹介された。",
+        "AntigravityのOrchestratorでは、実行役の検証失敗時に計画役に制御を戻すことで柔軟なエラー修復を可能にしている。",
+        "複数モデルの役割分担を同一コンテキストで管理することで、マルチエージェントシステムの効率性と信頼性を高める設計手法として注目される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "常駐型AIエージェントを複数インスタンスで動かすときの定時ジョブリーダー選出設計",
+      "url": "https://zenn.dev/hach/articles/chat-agent-scheduler-leader-election-design",
+      "published": "Sun, 29 Nov 2026 21:08:24 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "チャットに常駐して「朝レポートを投稿する」「定期的にカレンダーを巡回してリマインドする」といった定時ジョブを持つAIエージェントは、可用性やスケールアウトの都合でプロセスを複数インスタンス起動したくなる場面があります。ところが素直に複数台立てると、新しい問題が起きます。同じ定時ジョブが、インスタンスの数だけ同時に走ってしまうという問題です。朝レポートが同じチャンネルに3回投稿される、リマインドが人数分重複して届く——ユーザーから見ると単純に「バグっている」としか見えません。この記事では、複数インスタンスのうち1台だけに定時ジョブを実行させる**リーダー選出(Leader Election...",
+      "category": "開発・技術",
+      "title_ja": "常駐型AIエージェントの複数インスタンス運用における定時ジョブ重複実行防止とリーダー選出パターン",
+      "points": [
+        "チャット常駐型AIエージェントを可用性向上のため複数台で起動する際の、定時ジョブ重複実行問題を解決する設計パターンが解説された。",
+        "単純なスケールアウトで発生する「重複通知」等の問題を防御するため、リーダー選出（Leader Election）メカニズムの導入が必要となる。",
+        "本番環境でのAIエージェント運用において可用性確保と安定したジョブ実行を両立させるための必須知識となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Kimi K3.1 Pro ResearchでWeiboのセンチメントを決算と照らし合わせる",
+      "url": "https://zenn.dev/everyinfra/articles/kimi-k3-1-pro-sentiment-earnings-research",
+      "published": "Sun, 29 Nov 2026 20:27:02 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事は EveryInfra ブログ からの転載です（原文が正本です）。 Teslaは2026年10月21日に第3四半期決算を発表しました。その11日後、11月2日00:18（SGT）に、WeiboでTeslaの決算に関する投稿を検索しました。返ってきた投稿は17件で、そのうちTeslaの決算に関するものは3件だけでした。 10月22日より前の投稿は1件だけでした。Redditで同じ検索を行うと、8件中7件が10月21日から22日の投稿でした。この差が1つ目の教訓です。ソーシャル検索が映すのは検索を実行した時点の状況であり、決算発表前後の期間ではありません。 2つ目の教訓は、10月2...",
+      "category": "開発・技術",
+      "title_ja": "Kimi K3.1 Pro Researchを用いたWeiboのセンチメント分析と決算データ比較の教訓",
+      "points": [
+        "テスラ第3四半期決算発表後のWeibo（微博）投稿データを用いて、Kimi K3.1 Pro Researchによるセンチメント分析の検証が行われた。",
+        "ソーシャル検索が検索実行時点の状況を反映するため時系列の差異が生じる点や、プラットフォームごとのユーザー反応の違いが明確になった。",
+        "LLMを用いたSNS感情分析や市場リサーチにおいて、検索データのタイムスタンプやプラットフォーム特性を考慮する重要性を提示している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "あえて抽象度を下げる技術選定",
+      "url": "https://qiita.com/maskot1977/items/b093bdbc46fa20fa1b7f",
+      "published": "2026-11-30T11:16:57+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "提供されているソース群は、単なる個別技術の解説にとどまらず、「現代のソフトウェア開発におけるAIとの協働」「堅牢な認証・セキュリティ対策の実装」「クラウド・インフラ基盤の最適な選定」「低レイヤー技術への探究」「データ構造とナレッジの体系化」 という、実務開発者が直面する極...",
+      "category": "開発・技術",
+      "title_ja": "AIとの協働時代における「あえて抽象度を下げる技術選定」と堅牢な基盤設計",
+      "points": [
+        "現代のAI協働開発において、あえて高レベルな抽象化を避け、低レイヤーや具体的な技術構造を選択する技術選定の考え方が提示された。",
+        "過剰な抽象化層を減らすことで、AIによるコード生成精度向上、セキュリティ対策の明確化、データ構造の堅牢性を実現する狙いがある。",
+        "生成AI時代のシステムアーキテクチャにおいて、AIが正しく理解・保守しやすいコードベースを設計するための重要アプローチとなる。"
+      ],
+      "importance": 4
+    }
+  ]
+}
