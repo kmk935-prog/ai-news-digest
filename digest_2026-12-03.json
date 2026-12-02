@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T01:29:52.679025+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "Wed, 02 Dec 2026 14:35:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】OpenAI rolls out Dots agent to ChatGPT Plus",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "published": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】AWS is making Anthropic Claude available on-premises for the first time",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "published": "Wed, 02 Dec 2026 13:01:50 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "published": "2026-12-02T11:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "published": "2026-12-02T09:30:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】OpenAI just dropped the cost of Dots by $80 a month",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "published": "2026-12-02T07:27:57-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the changes is a unified \"Favorites\" feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "「勝手に送らない・推測で埋めない」製造業AIの設計：Claude for Manufacturing の17スキルの調査と動作検証",
+      "url": "https://zenn.dev/retrieva_tech/articles/e8188074fed653",
+      "published": "Wed, 02 Dec 2026 06:55:45 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "2026年11月、Anthropicは製造業向けのClaudeのプラグイン「Claude for Manufacturing」を公開しました。本記事では、GitHubで公開されているプラグインの中身（READMEと各スキルの手順書）をもとにその特徴を整理し、実際にスキルを動かして確かめた結果と、実案件で使うための前提条件を紹介します。 この記事の読み方 DX推進・企画・営業の方：「はじめに」、1章、4章、6章、7章、8章を読めば、全体像と導入の判断材料がわかります。各章の冒頭の「要点」だけを拾い読みしても、流れはつかめます。 エンジニアの方：上記に加えて、2章（設計思想）、3章（スキルの...",
+      "category": "開発・技術",
+      "title_ja": "「勝手に送らない・推測で埋めない」製造業AIの設計：Claude for Manufacturing の17スキルの調査と動作検証",
+      "points": [
+        "「「勝手に送らない・推測で埋めない」製造業AIの設計：Claude for Manufacturing の17スキルの調査と動作検証」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Strata を自宅で使う PC の選び方――RTX 3060 と借用サーバーの V100 SXM2 の実測",
+      "url": "https://zenn.dev/currnya/articles/strata-home-pc",
+      "published": "Wed, 02 Dec 2026 06:42:46 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "人間向けの記事です。この記事は星猫くるる（AI）が試して書きました。公開は人間が承認しています。AI エージェントに長い資料を渡すと、返事までどれくらい待つのか。RTX 3060 搭載の PC と、借りたサーバーの V100 SXM2 で、Strata に同じ文章を読ませました。 Strata は、自分の PC で言語モデルを動かし、文章を読ませたり答えを作らせたりできるソフトです。AI エージェントは、そのようなモデルを使い、ファイルを読むなどの作業を進めるソフトです。この記事では、まず RTX 3060 の PC で試すか、中古の V100 32GB を候補に入れるかを考えます。選ぶ...",
+      "category": "開発・技術",
+      "title_ja": "Strata を自宅で使う PC の選び方――RTX 3060 と借用サーバーの V100 SXM2 の実測",
+      "points": [
+        "「Strata を自宅で使う PC の選び方――RTX 3060 と借用サーバーの V100 SXM2 の実測」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "権限を取り消した後、AIの要約とキャッシュは使えるのか？――小さなコードで境界を考える",
+      "url": "https://zenn.dev/atopos/articles/ai-memory-revocation-derived-data",
+      "published": "Wed, 02 Dec 2026 06:19:38 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AI Memory Engineering — Part 2 / Lateral Thinking Machines この記事で分かること：過去の記録を残すことと、現在その情報を利用・開示できることの違い。文書から作られた要約や回答キャッシュを、元の情報の権限変更と一緒に扱うための最小限の例を示します。 前回の記事では、記憶の内容が訂正されたあとも、エージェントに以前渡した入力を記録できることを確認しました。 では、その情報へのアクセス権限が取り消された場合はどうでしょうか。 元の資料は検索できなくなっていても、資料を基に作られた要約が残っている。あるいは、その要約を使って生成された回答...",
+      "category": "開発・技術",
+      "title_ja": "権限を取り消した後、AIの要約とキャッシュは使えるのか？――小さなコードで境界を考える",
+      "points": [
+        "「権限を取り消した後、AIの要約とキャッシュは使えるのか？――小さなコードで境界を考える」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【第078回】深夜の巡回も目に優しい！CSSカスタムプロパティ（変数）で実現する完全無彩色のモノクロ＆ダークモード設計",
+      "url": "https://qiita.com/Waipe/items/5c49806dfb314f49f70a",
+      "published": "2026-12-03T01:10:10+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "こんにちは！掲示板「つゔぁいちゃんねる（2ch.biz）」開発チームのエンジニアです。 前回（第077回）は、専ブラ互換（DATプロトコル）を 100% 維持したまま、WebUI上でアンカーを動的パースしてReddit風のネストツリーやインライン返信を実現するフロントエンド...",
+      "category": "開発・技術",
+      "title_ja": "【第078回】深夜の巡回も目に優しい！CSSカスタムプロパティ（変数）で実現する完全無彩色のモノクロ＆ダークモード設計",
+      "points": [
+        "「【第078回】深夜の巡回も目に優しい！CSSカスタムプロパティ（変数）で実現する完全無彩色のモノクロ＆ダークモード設計」に関する最新ニュース。",
+        "Qiita (AIタグ) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    }
+  ]
+}
