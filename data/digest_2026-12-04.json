@@ -1,52 +1,82 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T05:47:37.456639+09:00",
+  "updated_at": "2026-12-04T19:29:01.701888+09:00",
   "total_count": 10,
   "articles": [
     {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "published": "Thu, 03 Dec 2026 19:59:55 +0000",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "Fri, 04 Dec 2026 00:35:52 +0000",
       "source": "TechCrunch AI",
-      "summary_raw": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "summary_raw": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
       "category": "海外トレンド・速報",
-      "title_ja": "AI分野の最重要指標はまだ健全：GPUレンタル価格が引き続き安定推移",
+      "title_ja": "NVIDIAのジェンスン・フアンCEO、米上院公聴会で信頼性に厳しい追及を受ける",
       "points": [
-        "AI市場で最も注視されているGPUのレンタル価格が、現在も安定して推移していることが報じられた。",
-        "計算資源（コンピュート）市場がNvidiaの最新動向を慎重に見極める中、実需要の底堅さが確認されている。",
-        "AIバブル懸念が囁かれる中で、インフラ需要のリアルタイムな健全性を測るシグナルとして継続的な注視が必要である。"
+        "NVIDIAのジェンスン・フアンCEOが米上院公聴会に出席し、超党派の議員から激しい追及を受けた。",
+        "中国への半導体密輸疑惑や政界との関係、過去の社内スキャンダルなど多角的な批判が集中し、経営陣の信頼性に疑義が突きつけられた。",
+        "世界最高峰のAIインフラ企業のガバナンス問題や、米中規制対立を巡る今後の市場・事業展開への影響が懸念される。"
       ],
       "importance": 4
     },
     {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "published": "Thu, 03 Dec 2026 19:52:11 +0000",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "published": "Fri, 04 Dec 2026 00:14:12 +0000",
       "source": "TechCrunch AI",
-      "summary_raw": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "summary_raw": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
       "category": "海外トレンド・速報",
-      "title_ja": "Nvidiaのジェンセン・ファンCEO、上院公聴会で半導体密輸の背景にあるサプライチェーンの課題を指摘",
+      "title_ja": "ウォーレン上院議員「NVIDIAのフアンCEOは議会で虚偽の証言をした、起訴すべき」",
       "points": [
-        "Nvidiaのジェンセン・ファンCEOが米上院公聴会に出席し、自社チップの密輸・流出問題について証言した。",
-        "顧客に販売した後の第三者への転売や迂回ルートでの流出を、自社のみで完璧に追跡・把握することは困難であると説明した。",
-        "米国の輸出規制強化に伴い、ハイテク半導体の流出防止策や今後のサプライチェーン監視のあり方に注目が集まる。"
+        "米上院銀行委員会の幹部であるウォーレン議員が、NVIDIAのフアンCEOを偽証罪の疑いで司法省へ刑事告発することを示唆した。",
+        "規制対象となるAI半導体の輸出や調査を巡る議会答弁において、フアンCEOの証言に意図的な虚偽があったと主張されている。",
+        "米政府による対中半導体規制の法的追及が強まる中、NVIDIAの経営および株価に対する重大なリスク要因として注視が必要である。"
       ],
       "importance": 4
     },
     {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "published": "Thu, 03 Dec 2026 17:36:34 +0000",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "Thu, 03 Dec 2026 22:22:38 +0000",
       "source": "TechCrunch AI",
-      "summary_raw": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "category": "海外トレンド・速報",
-      "title_ja": "「取締役会から辞任を要求されたわけではない」Nvidiaのジェンセン・ファンCEOが辞任の経緯を証言",
+      "summary_raw": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "category": "ビジネス・導入",
+      "title_ja": "「バイブ・コーディング」スタートアップが広告導入で成長模索、スパム増大のリスクも浮上",
       "points": [
-        "Nvidiaのジェンセン・ファンCEOが、幹部従業員との不適切な関係により企業の行動規範に違反し辞任したと証言した。",
-        "取締役会からの直接の解任要請ではなく、規範違反に伴う自発的な辞任手続きであったことを主張している。",
-        "AI業界を牽引するトップの電撃辞任が、Nvidiaの今後の経営体制や株式市場に与える影響が大きく懸念される。"
+        "AIコーディングプラットフォームを手掛けるEmergentやReplitが、Google広告を組み込んだ新たな収益モデルの実験を開始した。",
+        "ユーザーがAIで生成した大量のアプリに広告枠を設けることで顧客獲得を目指すが、質の低いコンテンツの乱立が懸念されている。",
+        "AIによる開発支援ツールのマネタイズ手法として注目される一方で、プラットフォーム全体の品質管理とスパム対策が今後の課題となる。"
       ],
-      "importance": 5
+      "importance": 3
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "published": "2026-12-03T18:15:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "「シリコンバレーの王」への盲信を問う：NVIDIAフアンCEOの公聴会失態が浮き彫りにしたリスク",
+      "points": [
+        "NVIDIAおよびAI業界全体を牽引してきた「代わりの効かない天才」フアンCEOのカリスマ性に対し、過度の依存を危ぶむ論評が提示された。",
+        "米上院公聴会での対応の拙さが浮き彫りになり、特定のカリスマ経営者の手腕に過度に依存する業界の構造的リスクが浮き彫りとなった。",
+        "単一の企業やリーダーに偏重するサプライチェーンとAI業界全体のガバナンス体制の見直しが進む可能性がある。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "published": "2026-12-03T17:59:14-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "「AIによる暗号破綻」の懸念が拡大、耐性暗号規格への移行要求が急増",
+      "points": [
+        "高度化したAI技術によって現行の暗号通信や暗号資産（ビットコイン等）が破られるという警告がテクノロジー業界内で急増している。",
+        "CloudflareのCEOをはじめとする主要テック企業が、既存暗号の限界を指弾し、次世代の耐性暗号規格の迅速な導入を訴えている。",
+        "Web通信の基盤セキュリティや金融インフラを揺るがす深刻な脅威として、ポスト量子暗号（PQC）をはじめとする暗号刷新の動向が注目される。"
+      ],
+      "importance": 4
     },
     {
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
@@ -55,103 +85,73 @@
       "source": "The Verge AI",
       "summary_raw": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
       "category": "セキュリティ・倫理",
-      "title_ja": "OpenAI、データセンターの電力消費に伴う気候変動と人権侵害の懸念で国連に申し立てを受ける",
+      "title_ja": "OpenAI、データセンターの環境負荷と人権侵害を巡り国連に申し立てられる",
       "points": [
-        "OpenAIが運営する巨大AIデータセンターの電力消費と環境負荷を巡り、国連人権理事会へ人権侵害の申立書が提出された。",
-        "エネルギー多消費型の生成AIが気候変動を加速させ、間接的に人権被害を引き起こしていると主張されている。",
-        "AI開発に伴うESG（環境・社会・ガバナンス）課題の表面化を受け、今後のデータセンター運用や環境規制の強化が注目される。"
+        "OpenAIが運用する巨大AIデータセンターの甚大な電力消費が環境破壊を引き起こしているとして、国連人権理事会に人権侵害の申立がなされた。",
+        "AIモデルの大規模化に伴う環境負荷や気候変動の影響に対し、十分な緩和措置をとっていない点が人権上の問題として追及されている。",
+        "持続可能なAI開発（サステナブルAI）への社会的関心が高まり、電力効率の改善や環境規制の強化が強く求められる可能性がある。"
       ],
       "importance": 4
     },
     {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "published": "2026-12-03T13:00:00-05:00",
-      "source": "The Verge AI",
-      "summary_raw": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
+      "title": "LiveKit Agents / Pipecat を使ってリアルタイム音声AI Agentを構築する",
+      "url": "https://zenn.dev/yuki_uchida/articles/3d55fd3b6e301b",
+      "published": "Fri, 04 Dec 2026 07:00:27 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事は Media over QUIC Advent Calender 2026 の 4日目の記事です。 こんにちは。NTT ドコモビジネスでWebRTC / MoQ / AI Agent Researcherをやっている ucchy です。 ここ2,3年でLLMも大きく進化しましたね。エンジニアの方であればコーディングエージェントを使って商用コードを書いている人もいるでしょう。 そして最近、Web会議にAIが参加して要点をまとめてくれたり、音声の飲食店の予約をしようとして電話を掛けると、AIが出て来ることも増えてきました。 こういった音声AI Agentはどうやって実現されているの...",
       "category": "開発・技術",
-      "title_ja": "Google、AIと共同でゲームを制作できる新ツール「Pillowfort」を発表",
+      "title_ja": "LiveKit AgentsとPipecatを活用したリアルタイム音声AIエージェントの構築手法",
       "points": [
-        "GoogleがGemini 4モデルファミリーを活用した、AIとの共創型ゲーム制作ツール「Pillowfort」の実験的提供を開始した。",
-        "ユーザーがAIとやり取りしながら、2Dおよび3Dゲームの構築・改善・公開を直感的に行えるシステムとなっている。",
-        "ゲーム開発のハードルが大幅に下がり、個人クリエイターや小規模スタジオにおける新たな制作スタイルの創出が期待される。"
+        "WebRTCやMoQ技術を基盤に、LiveKit AgentsやPipecatを用いたリアルタイム音声AIエージェントの開発手法が公開された。",
+        "近年のLLMの進化に伴い、低遅延での音声コミュニケーションが可能な電話対応やミーティング参加AIの実装が急速に普及している。",
+        "ビジネスにおける顧客対応や自動電話予約など、音声インターフェース型エージェントの実用化に向けた技術的基盤として期待される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIエージェントのE2Eテスト設計: 決定論化の範囲と、LLM-as-judgeの死角",
+      "url": "https://zenn.dev/yx/articles/2b3ae7a31597f0",
+      "published": "Fri, 04 Dec 2026 07:00:02 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AIエージェントのE2Eテストでは、従来のE2Eテストが前提にしていた「同じ入力を与えれば同じ出力が返る」という土台が、操作と判定の両方で崩れる。エージェントは自然言語の指示を受けて、その場でどの要素をクリックし、どの順序で操作するかを自分で決めるため、操作そのものが非決定的になる。さらに「応答がユーザーの意図に沿っているか」のような正しさの判定は、文字列の一致やDOM構造の比較では表現できず、結局もう1つのLLMに判定を委ねることになる。 2026年12月、ZennではAIエージェント向けE2EテストフレームワークのOSS「e2e」を紹介する記事が公開され、短期間で大きな反響を呼んだ。...",
+      "category": "開発・技術",
+      "title_ja": "AIエージェント向けE2Eテストの設計論：決定論化の範囲と「LLM-as-judge」の課題",
+      "points": [
+        "AIエージェントのE2Eテストにおいて、確率的な挙動と「LLM-as-judge」による評価の限界を克服するためのテスト設計論が提案された。",
+        "入力に対して操作手順が変化するAI特有の非決定性により、従来の比較検証が通用しないという開発現場の深刻な課題が背景にある。",
+        "AIエージェントの品質保証や商用アクセプタンスプロセスの標準化に向け、開発ツールや評価フレームワークの動向が注視される。"
       ],
       "importance": 4
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "published": "2026-12-03T12:42:52-05:00",
-      "source": "The Verge AI",
-      "summary_raw": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-      "category": "海外トレンド・速報",
-      "title_ja": "ブラックフライデーで失敗：自律型「AIショッピングエージェント」の実装における壁",
+      "title": "AI秘書、本当にどこまで自走するか試した — 話題の作り方を、そのまま自分のタスクで検証した記録",
+      "url": "https://zenn.dev/nimeroa/articles/2644761ba9d776",
+      "published": "Fri, 04 Dec 2026 06:58:06 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "※この記事は、2026年11月27日にnoteで公開した記事の転載です。 最初に正直に書いておきます。 この記事は、AI秘書に下書きを書かせています。テーマは「AI秘書はどこまで自分でやってくれるのか」です。 つまり、AI秘書が「AI秘書はここまでできます」という記事を書いている。冷静に考えると、かなりアホな入れ子構造です。で、そんなアホなことを頼んでいるうちの社長も、相当アホだと思います。でも、だからこそ検証になります。どこまで書けたか、どこで止まったか、そのままが結果になるからです。 先に、一人称の断りを入れておきます。この記事に出てくる「私」は、頼んだ側の人間（私）のことです。 あ...",
+      "category": "ビジネス・導入",
+      "title_ja": "AI秘書の実走検証：業務タスクの自律遂行と記事執筆はどこまで可能なのか",
       "points": [
-        "ブラックフライデーセール期間中、消費者に代わって自動購入を行うAIエージェントが期待通りの成果を出せなかったことが報じられた。",
-        "メールの閲覧やWeb巡回、決済までを自動化する構想だが、動的なサイトUIや在庫争奪戦、予期せぬエラーへの対応不足が露呈した。",
-        "実社会でAIエージェントに意思決定や金銭取引を自律委任することの難しさと、今後の信頼性向上の課題を提示している。"
+        "AI秘書ツールに日常タスクや自身の検証記事の作成を依頼し、実業務でどこまで自律的に行動できるかを検証した実践記録が公開された。",
+        "記事自体をAI秘書に作成させる試みを通じ、実用的な業務こなせる範囲と、人間が介入すべきボトルネックが具体的に整理された。",
+        "生成AIをビジネスの即戦力・補助者として組み込む具体的なノウハウや、AIと人間のタスク分担の境界線を知るうえで有益である。"
       ],
       "importance": 3
     },
     {
-      "title": "レビューが承認まで収束しないときの対処",
-      "url": "https://zenn.dev/toshibowie/articles/f1b116ea7b9f88",
-      "published": "Thu, 03 Dec 2026 14:20:48 GMT",
-      "source": "Zenn (AIトピック)",
-      "summary_raw": "エージェント同士が修正と再レビューを延々と繰り返して承認にたどり着かないという状況を整理しました。直し続けるより先に、止まる仕組み作りをするが定石のようです。 レビュー・ループの罠にハマる原因は次のどれかに落ち着くようです。 「何をもって承認か」が、合否を判定できる形で先に決まっていない。 レビューが差分全体を毎回読み直すことで、元々あった問題を周ごとに少しずつ「新しく」見つけているだけ。 好みやスタイルまで指摘してくる。 行単位の指摘なので、同じ種類・内容のバグが次の周まで残ります。 最初に整理した解決策は、次の5つ： 往復回数に上限をつける。 たとえば3回まで。それ以上は回さず、人に...",
-      "category": "開発・技術",
-      "title_ja": "AIエージェント間のコードレビューで無限ループを防ぐための5つの解決アプローチ",
-      "points": [
-        "AIエージェント同士が修正とレビューを延々と繰り返し、承認に至らない「レビュー・ループ」の発生原因と対策が整理された。",
-        "合否基準の曖昧さや差分全体の再読み込みによる新問題の誤検知などが無限ループを引き起こす要因となっている。",
-        "レビュー上限回数の設定や人間への通知・エスカレーションなど、実用的なエージェント連携設計の定石として参考になる。"
-      ],
-      "importance": 3
-    },
-    {
-      "title": "テストが通っても、仕様の根拠は合っているとは限らない",
-      "url": "https://zenn.dev/bricks/articles/expectations-need-an-independent-spec",
-      "published": "Thu, 03 Dec 2026 14:07:57 GMT",
-      "source": "Zenn (AIトピック)",
-      "summary_raw": "実装と同じ誤読で期待値を作れば、テストもその誤読に同意できます。 この説明のために定義した架空のワークショップW-01で、旧式に合わせた3件の期待値と、仕様から導いた4件を比べました。どの条件から期待値を決めるか、直しすぎをどのケースで見つけるかを整理します。 今回の架空仕様は2文です。 登録会員が2人以上であれば参加できる。ゲストの同行は認めるが、ゲストは最低人数に数えない。 入力は会員数・ゲスト数とも0以上の整数に限定します。入力形式や負数などの検証を扱う例ではありません。 旧実装は、両者の合計で判定する式です。 この旧式の判定に合わせ、説明用に次の3件を置きます。実際の非公開テスト...",
-      "category": "開発・技術",
-      "title_ja": "テスト通過＝正しい実装とは限らない：「誤読の合意」を防ぐ仕様根拠に基づくテスト設計",
-      "points": [
-        "実装とテストの双方で同じ誤認・仕様誤読があると、テストが通ってもバグを見逃してしまう問題構造が解説された。",
-        "架空のワークショップ仕様をもとに、入力条件や期待値の導出根拠を厳密に定義して不具合を防ぐ手法が提示されている。",
-        "生成AIによるコード・テスト自動生成が浸透する中で、仕様根拠の整合性を人間がどう担保すべきかの重要な示唆となる。"
-      ],
-      "importance": 3
-    },
-    {
-      "title": "Claude Codeの複数セッション開発──全体管理・進捗管理・作業者の役割分担",
-      "url": "https://zenn.dev/ichikawa_y/articles/claude-code-pm-worker-roles",
-      "published": "Thu, 03 Dec 2026 14:01:01 GMT",
-      "source": "Zenn (AIトピック)",
-      "summary_raw": "この記事は、筆者が 1 人で進めている小規模なプロジェクトで、2026-11-20 から 12-03 まで（うち PR のマージがあった日は 11 日）に使った運用の記録です。環境は Claude Code のデスクトップアプリ（Code タブ、Windows 11）で、start_session などのツール名や通知の動きはこの時点のアプリのものです。 セッションを 全体管理・進捗管理・作業者・レビュワー に分け、それぞれの手順を Markdown の手順書にしました。 進捗管理はコードを書きません。作業者はタスク 1 件を worktree で実装し、レビュー・PR・CI・マージまで...",
-      "category": "開発・技術",
-      "title_ja": "Claude Codeを用いた複数セッション運用法：役割分担とGit Worktreeによる効率開発",
-      "points": [
-        "Claude Codeを活用し、個人開発で複数セッションを使い分けた実運用ノウハウが公開された。",
-        "セッションを「全体管理」「進捗管理」「作業者」「レビュワー」に役割分担し、Git worktreeと連携させて1タスクずつ独立して進める手法を確立している。",
-        "CLI/デスクトップAIツールを用いたマルチエージェント的開発手法の実践例として、生産性向上に直結する知見である。"
-      ],
-      "importance": 4
-    },
-    {
-      "title": "Claude Platform 向け Terraform プロバイダーがベータ公開｜IaC 管理",
-      "url": "https://qiita.com/picnic/items/18ba57dd7a8d3db46ef4",
-      "published": "2026-12-04T04:42:57+09:00",
+      "title": "アリババ次世代動画モデル「Happy Wan」は2026年12月発表か？HappyHorse×Wan統合の最新リークと確認済みシグナル整理",
+      "url": "https://qiita.com/yoxi957/items/5e9036e63f3d9bd6d7e3",
+      "published": "2026-12-04T19:08:46+09:00",
       "source": "Qiita (AIタグ)",
-      "summary_raw": "はじめに 2026年12月3日、Anthropic は Claude Platform 向けの Terraform プロバイダーをベータ版として公開しました。Terraform Registry のソースアドレス anthropics/anthropic からインストール...",
-      "category": "開発・技術",
-      "title_ja": "Anthropicが「Claude Platform」向けTerraformプロバイダーのベータ版を公開",
+      "summary_raw": "2026年12月初旬時点でアリババの公式技術レポートや仕様はまだ未発表ですが、開発者コミュニティでは「HappyHorse」と「Wan」を統合した次世代動画モデル（通称 Happy Wan）が今月登場するのではないかとの観測が強まっています。確認済みシグナルと未確認情報を整...",
+      "category": "LLM・生成AI",
+      "title_ja": "アリババの次世代動画生成AI「Happy Wan」リーク情報まとめ：HappyHorseとWanの統合動向",
       "points": [
-        "AnthropicはClaude Platformのリソースや設定をコードで管理（IaC）できるTerraformプロバイダーのベータ版を公開した。",
-        "Terraform Registry（anthropics/anthropic）から利用可能で、AIプラットフォーム構成の自動化・バージョン管理が可能となる。",
-        "エンタープライズでのAI導入において、インフラや権限設定のCI/CD自動化および管理コストの削減が期待できる。"
+        "中国アリババが開発中の「HappyHorse」と「Wan」を統合した次世代動画生成モデル「Happy Wan」が近々公開されるとの観測が強まっている。",
+        "コミュニティ内でのリーク情報や確認済みの開発シグナルに基づき、新モデルの予測機能や技術構成の整理が行われた。",
+        "OpenAIのSora等に対抗する中国発の最新動画生成モデルとして、生成パフォーマンスや商用利用の可能性に大きな注目が集まる。"
       ],
-      "importance": 4
+      "importance": 3
     }
   ]
 }
