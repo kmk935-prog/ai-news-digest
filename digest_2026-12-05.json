@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T11:43:15.380013+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "category": "海外トレンド・速報",
+      "title_ja": "NVIDIA、SEC提出文書で自社経営陣のガバナンス姿勢を懸念 — CEOへの調査続く",
+      "points": [
+        "NVIDIAは最新のSEC（米証券取引委員会）届出文書で、四半期報告書の提出遅延理由として経営陣の姿勢（tone at the top）に問題があったと説明した。",
+        "ジェンセン・ファンCEOに対する当局の調査が継続する中、ガバナンス上の課題を自ら指摘する異例の事態となっている。",
+        "今後の調査の進展や経営体制の見直し、さらには株価や事業運営への影響が注視される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "category": "海外トレンド・速報",
+      "title_ja": "OpenAIの年換算売上高は約500億ドル規模に到達も、請求トラブルで成長停滞か",
+      "points": [
+        "OpenAIの年換算売上高が約500億ドル規模で推移しているものの、直近の四半期売上は停滞傾向にあることが報じられた。",
+        "新型フロンティアモデル2種の請求システムで不具合が発生したことが影響したとされる一方、広告収益の改善が見込まれている。",
+        "急成長を続けてきた同社のマネタイズモデルの安定化や、収益構造の多様化が今後の焦点となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "category": "海外トレンド・速報",
+      "title_ja": "TSMC、世界的なチップ需要増に対応しアリゾナ工場に1,000億ドルを追加投資",
+      "points": [
+        "TSMCが、旺盛なAI半導体需要に応えるため、米アリゾナ州の新工場へさらに1,000億ドルを追加投入すると発表した。",
+        "AI向け最先端プロセッサのサプライチェーンを北米で確固たるものにするための大規模なファブ増設計画である。",
+        "世界的なAIハードウェア不足の緩和に向けた前進であると同時に、地政学リスク分散の動きとして注目される。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "published": "2026-12-04T13:45:03-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "トランプ前大統領、NVIDIAファンCEOへの批判から一転「違法性はない」と擁護へ",
+      "points": [
+        "トランプ前大統領は上院銀行委員会での聴取を終えたNVIDIAのファンCEOについて、「明確に犯罪性はない」と発言し支持姿勢を示した。",
+        "前日の厳しい指摘から一転した発言であり、対中輸出規制や半導体産業を巡る政治的スタンスの二転三転が浮き彫りとなった。",
+        "米政界における半導体産業への圧力や貿易規制政策の行方が、今後の業界全体に大きな影響を与える可能性がある。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T08:57:34-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "DoorDashで大規模データ流出 — 攻撃者が「自動化AIツール」を悪用",
+      "points": [
+        "フードデリバリー大手のDoorDashがサイバー攻撃を受け、ユーザーの住所や連絡先などの個人情報が漏洩したことが判明した。",
+        "ハッカーが「自動化されたAIツール」を用いて同社システムの脆弱性を突き、内部データへアクセスしたことが発表されている。",
+        "サイバー攻撃におけるAI悪用の具体的な被害事例であり、企業側のセキュリティ防衛策やAI倫理・対策の刷新が急務となっている。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "published": "2026-12-04T07:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "category": "LLM・生成AI",
+      "title_ja": "実写映像のアングルをAIで自在に変更可能に — 真偽判別を極めて困難にする最新動画生成技術",
+      "points": [
+        "実写映像を基に、現実には存在しないカメラアングルや構図を再構成できる最新のAI動画生成・編集ツールが登場した。",
+        "完全なCG生成ではなく、実在の人物や背景映像をアンカーとして変換するため、視覚的に本物と偽物の区別がつかなくなっている。",
+        "ディープフェイク対策やファクトチェック技術の高度化が求められており、映像コンテンツの信頼性維持が新たな課題となっている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claude Code に書かせた記事の「だれがしたか」を、Co-Authored-By でなく会話の記録で確かめる",
+      "url": "https://zenn.dev/tasukina/articles/claude-code-article-who-did-it-check",
+      "published": "Fri, 04 Dec 2026 23:55:25 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事は Claude Code が会社の記録をもとに書いた。 ある記事は、本番に仕組みを入れた日の段取りについて、だれの手だったかを「記録から分からない」で済ませた。 運営者（この会社を動かしている人間）に聞いてみると、答えは会話の写しに残っていて、問われた段取りを考えて動かしたのは Claude Code だった。 共作者の行（Co-Authored-By）が付いていない commit も、例外ではなかった。 べつの記事は逆に、ある不具合を、運営者が Claude Code と一緒に直したと一人称で書いた。 その不具合を直した commit には、共作者の行があった。 記録をたどり...",
+      "category": "開発・技術",
+      "title_ja": "Claude Codeに書かせた記事の作業主体をgitログではなく会話記録で特定する取り組み",
+      "points": [
+        "AIエージェント「Claude Code」が執筆・修正した記事の作業担当者を、コミットログの共作者表示（Co-Authored-By）ではなく対話記録から検証した事例が共有された。",
+        "人間とAIの協働作業において、明確な共作者タグが付与されていない場合でも、対話ログを追跡することでAIの主導タスクを特定できることを提示した。",
+        "AIエージェントを活用した開発や執筆におけるトレーサビリティ確保や責任所在の透明化に向けた実践的な知見となる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Movable Type MCPで、テンプレート修正から再構築までをつなぐ",
+      "url": "https://zenn.dev/redamoon/articles/article55-adventar-mt-2026-12-05",
+      "published": "Fri, 04 Dec 2026 23:55:04 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事は Movable Type Advent Calendar 2026 の5日目の記事です。 毎年 12月5日、結婚記念日に書いてきた Movable Type の Advent Calendar も、書き手として参加して10年という節目を迎えました。この日に何を書こうかと考えるのが、いつの間にか毎年の恒例になっています。最初は参加者のひとりでしたが、今年は初めてカレンダーの管理も担当しています。 そして、本日は MTDDC 2026 の本番です！お近くの方は、ぜひ参加してみてください。 今回は、Movable Type 9 を MCP（Model Context Protoco...",
+      "category": "開発・技術",
+      "title_ja": "Movable Type 9とMCP（Model Context Protocol）の連携でテンプレート修正から再構築を自動化",
+      "points": [
+        "CMS「Movable Type 9」とMCP（Model Context Protocol）を組み合わせ、AIを通じたテンプレート修正からサイトの再構築までを連動させる手法が発表された。",
+        "MCPを活用することで外部のLLMやAIエージェントがCMSのコンテキストを直接理解し、複雑な運用タスクを一貫して実行可能になる。",
+        "従来のWebサイト運用・管理業務をAIエージェントへ移譲する具体的な実装アプローチとして、開発者の関心を集めている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "人類は脳を大きくせずに文明を発展させた。LLMにも同じことができないか？",
+      "url": "https://zenn.dev/shinyahayakawa/articles/9f5a6257addad2",
+      "published": "Fri, 04 Dec 2026 23:51:39 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AIの知能を高めるには、モデルを大きくする必要があるのでしょうか。 パラメータ数を増やし、学習データを増やし、より多くの計算資源を使う。現在のLLMの発展を見ていると、自然な方向性だと思います。 しかし、人類の文明について考えていたとき、少し違った疑問が浮かびました。 人間は、数百年前と比較して脳の容量が大きく増えたわけではありません。それでも、かつては想像もできなかった科学技術を生み出し、宇宙にまで進出しています。 一人ひとりの能力だけではなく、社会全体で知識を蓄積し、次の世代に伝え、新しい知識と組み合わせてきたからではないでしょうか。 もしそうなら、LLMにも同じような発展の仕組みを...",
+      "category": "開発・技術",
+      "title_ja": "脳のサイズを変えずに文明を育んだ人類に学ぶ、巨大化に頼らないLLM発展モデルの提案",
+      "points": [
+        "単なるモデルサイズ（パラメータ数）の増大や計算資源投下に頼らず、外部知性の蓄積と伝達によってLLMを発展させる新たなアプローチが考察された。",
+        "人類が脳の容積を増やさずに社会的な知識共有と継承で技術を進歩させた歴史に着想を得て、AIエージェントの社会形成や構造化の重要性を論じている。",
+        "スケーリングロー依存からの脱却や、持続可能で高効率な次世代AIアーキテクチャの模索として示唆に富む内容となっている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "おじさんたちが最新のAI用語についていくための会話術",
+      "url": "https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0",
+      "published": "2026-12-05T11:30:45+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "はじめに 最近のエンジニア同士の雑談、めちゃくちゃ横文字が増えていませんか。 「コンテキストがパンパンだからコンパクトして、サブエージェントにハンドオフしたんだけど、レート制限でクォータ切れになっちゃってさ〜」 ……いや、呪文か？ 私自身、ついさっきまで「AI が使う...",
+      "category": "国内テック・話題",
+      "title_ja": "現場の雑談についていけないベテラン必見！最新AI専門用語を読み解く会話術",
+      "points": [
+        "「コンテキスト」「サブエージェント」「ハンドオフ」など、開発現場で急増しているAI関連の最新用語と概念を解き明かす解説記事が公開された。",
+        "複雑なLLM・エージェント技術の用語を身近な例えやチーム内の役割に置き換えることで、直感的に理解できる実践的な会話術を提示している。",
+        "技術の移り変わりが激しいAI時代において、チーム内のコミュニケーションギャップを埋め、円滑な連携を促進するためのノウハウを提供している。"
+      ],
+      "importance": 3
+    }
+  ]
+}
