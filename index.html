@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>AI Daily Digest | 2026-12-05</title>
+    <title>AI Daily Digest | 2026-12-06</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -82,7 +82,7 @@
                     本日の最新AIニュース
                 </div>
                 <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
-                    2026-12-05 ダイジェスト
+                    2026-12-06 ダイジェスト
                 </h2>
                 <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">
                     世界のAIトレンド・論文・ビジネス導入動向をGeminiが毎朝3行で要約
@@ -95,7 +95,7 @@
                     厳選 <strong class="text-blue-600 dark:text-blue-400 font-extrabold text-sm">10</strong> 件
                 </span>
                 <span class="px-3 py-1.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 shadow-sm">
-                    更新: 11:43 (JST)
+                    更新: 10:58 (JST)
                 </span>
             </div>
         </div>
@@ -107,12 +107,8 @@
         すべて (10)
     </button>
     
-        <button onclick="filterCategory('LLM・生成AI', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition whitespace-nowrap bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400">
-            LLM・生成AI (1)
-        </button>
-        
         <button onclick="filterCategory('セキュリティ・倫理', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition whitespace-nowrap bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400">
-            セキュリティ・倫理 (1)
+            セキュリティ・倫理 (3)
         </button>
         
         <button onclick="filterCategory('国内テック・話題', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition whitespace-nowrap bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400">
@@ -120,7 +116,7 @@
         </button>
         
         <button onclick="filterCategory('海外トレンド・速報', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition whitespace-nowrap bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400">
-            海外トレンド・速報 (4)
+            海外トレンド・速報 (3)
         </button>
         
         <button onclick="filterCategory('開発・技術', this)" class="cat-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition whitespace-nowrap bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-blue-500 dark:hover:border-blue-400">
@@ -143,9 +139,89 @@
         <div id="articlesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
+                 data-category="セキュリティ・倫理"
+                 data-title="openaiとanthropic、発見された暗号技術の脆弱性は「即座の脅威ではない」と声明を発表"
+                 data-content="openaiとanthropicが、暗号技術に関する脆弱性の研究について「即座の脅威ではない」とする共同声明を発表した。 両社はインターネットセキュリティの根幹をなす暗号の弱点を個別に発見し、米政府へ即座に報告していた。 即座の危険はないとされたものの、現行の暗号理論の基礎に関わる問題であり、今後のセキュリティ規格の改定や対応が注目される。">
+            <div>
+                <!-- Top metadata row -->
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300">
+                        セキュリティ・倫理
+                    </span>
+                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
+                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
+                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
+                    </div>
+                </div>
+
+                <!-- Title -->
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener noreferrer">
+                        OpenAIとAnthropic、発見された暗号技術の脆弱性は「即座の脅威ではない」と声明を発表
+                    </a>
+                </h3>
+
+                <!-- Source & Date -->
+                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
+                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
+                        TechCrunch AI
+                    </span>
+                    <span class="truncate">Sat, 05 Dec 2026 20:22:40</span>
+                </div>
+
+                <!-- 3-point summary box -->
+                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        3行要約ダイジェスト
+                    </div>
+                    <ul class="space-y-2">
+                        
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    1
+                </span>
+                <span>OpenAIとAnthropicが、暗号技術に関する脆弱性の研究について「即座の脅威ではない」とする共同声明を発表した。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    2
+                </span>
+                <span>両社はインターネットセキュリティの根幹をなす暗号の弱点を個別に発見し、米政府へ即座に報告していた。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    3
+                </span>
+                <span>即座の危険はないとされたものの、現行の暗号理論の基礎に関わる問題であり、今後のセキュリティ規格の改定や対応が注目される。</span>
+            </li>
+            
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer actions -->
+            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
+                <a href="https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
+                    元記事を読む
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+                <button onclick="copyArticle(this, 'OpenAIとAnthropic、発見された暗号技術の脆弱性は「即座の脅威ではない」と声明を発表', 'https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/')"
+                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
+                        title="タイトルとURLをコピー">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    <span>コピー</span>
+                </button>
+            </div>
+        </article>
+        
+        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="海外トレンド・速報"
-                 data-title="nvidia、sec提出文書で自社経営陣のガバナンス姿勢を懸念 — ceoへの調査続く"
-                 data-content="nvidiaは最新のsec（米証券取引委員会）届出文書で、四半期報告書の提出遅延理由として経営陣の姿勢（tone at the top）に問題があったと説明した。 ジェンセン・ファンceoに対する当局の調査が継続する中、ガバナンス上の課題を自ら指摘する異例の事態となっている。 今後の調査の進展や経営体制の見直し、さらには株価や事業運営への影響が注視される。">
+                 data-title="youtube、完全ai生成の楽曲をサブスク収益化の対象外にすると発表"
+                 data-content="youtubeが「完全にaiで生成された楽曲」をサブスクリプションからの収益分配対象から除外する方針を明らかにした。 ai楽曲の即時削除や完全な無収益化までは踏み込まないものの、クリエイターエコノミーにおけるaiコンテンツの扱いを明確化。 音楽業界の著作権問題への配慮が進む一方で、aiを利用したアーティストの収益化モデルに大きな変化をもたらす可能性がある。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -160,8 +236,8 @@
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" target="_blank" rel="noopener noreferrer">
-                        NVIDIA、SEC提出文書で自社経営陣のガバナンス姿勢を懸念 — CEOへの調査続く
+                    <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" target="_blank" rel="noopener noreferrer">
+                        YouTube、完全AI生成の楽曲をサブスク収益化の対象外にすると発表
                     </a>
                 </h3>
 
@@ -170,7 +246,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         TechCrunch AI
                     </span>
-                    <span class="truncate">Sat, 05 Dec 2026 01:29:08</span>
+                    <span class="truncate">Sat, 05 Dec 2026 18:51:03</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -185,21 +261,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>NVIDIAは最新のSEC（米証券取引委員会）届出文書で、四半期報告書の提出遅延理由として経営陣の姿勢（tone at the top）に問題があったと説明した。</span>
+                <span>YouTubeが「完全にAIで生成された楽曲」をサブスクリプションからの収益分配対象から除外する方針を明らかにした。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>ジェンセン・ファンCEOに対する当局の調査が継続する中、ガバナンス上の課題を自ら指摘する異例の事態となっている。</span>
+                <span>AI楽曲の即時削除や完全な無収益化までは踏み込まないものの、クリエイターエコノミーにおけるAIコンテンツの扱いを明確化。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>今後の調査の進展や経営体制の見直し、さらには株価や事業運営への影響が注視される。</span>
+                <span>音楽業界の著作権問題への配慮が進む一方で、AIを利用したアーティストの収益化モデルに大きな変化をもたらす可能性がある。</span>
             </li>
             
                     </ul>
@@ -208,12 +284,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" target="_blank" rel="noopener noreferrer" 
+                <a href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, 'NVIDIA、SEC提出文書で自社経営陣のガバナンス姿勢を懸念 — CEOへの調査続く', 'https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/')"
+                <button onclick="copyArticle(this, 'YouTube、完全AI生成の楽曲をサブスク収益化の対象外にすると発表', 'https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -224,168 +300,8 @@
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="海外トレンド・速報"
-                 data-title="openaiの年換算売上高は約500億ドル規模に到達も、請求トラブルで成長停滞か"
-                 data-content="openaiの年換算売上高が約500億ドル規模で推移しているものの、直近の四半期売上は停滞傾向にあることが報じられた。 新型フロンティアモデル2種の請求システムで不具合が発生したことが影響したとされる一方、広告収益の改善が見込まれている。 急成長を続けてきた同社のマネタイズモデルの安定化や、収益構造の多様化が今後の焦点となる。">
-            <div>
-                <!-- Top metadata row -->
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300">
-                        海外トレンド・速報
-                    </span>
-                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
-                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
-                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
-                    </div>
-                </div>
-
-                <!-- Title -->
-                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener noreferrer">
-                        OpenAIの年換算売上高は約500億ドル規模に到達も、請求トラブルで成長停滞か
-                    </a>
-                </h3>
-
-                <!-- Source & Date -->
-                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
-                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
-                        TechCrunch AI
-                    </span>
-                    <span class="truncate">Sat, 05 Dec 2026 00:14:47</span>
-                </div>
-
-                <!-- 3-point summary box -->
-                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
-                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
-                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                        3行要約ダイジェスト
-                    </div>
-                    <ul class="space-y-2">
-                        
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    1
-                </span>
-                <span>OpenAIの年換算売上高が約500億ドル規模で推移しているものの、直近の四半期売上は停滞傾向にあることが報じられた。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    2
-                </span>
-                <span>新型フロンティアモデル2種の請求システムで不具合が発生したことが影響したとされる一方、広告収益の改善が見込まれている。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    3
-                </span>
-                <span>急成長を続けてきた同社のマネタイズモデルの安定化や、収益構造の多様化が今後の焦点となる。</span>
-            </li>
-            
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Footer actions -->
-            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener noreferrer" 
-                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
-                    元記事を読む
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
-                <button onclick="copyArticle(this, 'OpenAIの年換算売上高は約500億ドル規模に到達も、請求トラブルで成長停滞か', 'https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/')"
-                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
-                        title="タイトルとURLをコピー">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                    <span>コピー</span>
-                </button>
-            </div>
-        </article>
-        
-        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
-                 data-category="海外トレンド・速報"
-                 data-title="tsmc、世界的なチップ需要増に対応しアリゾナ工場に1,000億ドルを追加投資"
-                 data-content="tsmcが、旺盛なai半導体需要に応えるため、米アリゾナ州の新工場へさらに1,000億ドルを追加投入すると発表した。 ai向け最先端プロセッサのサプライチェーンを北米で確固たるものにするための大規模なファブ増設計画である。 世界的なaiハードウェア不足の緩和に向けた前進であると同時に、地政学リスク分散の動きとして注目される。">
-            <div>
-                <!-- Top metadata row -->
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300">
-                        海外トレンド・速報
-                    </span>
-                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
-                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
-                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span></div>
-                    </div>
-                </div>
-
-                <!-- Title -->
-                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener noreferrer">
-                        TSMC、世界的なチップ需要増に対応しアリゾナ工場に1,000億ドルを追加投資
-                    </a>
-                </h3>
-
-                <!-- Source & Date -->
-                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
-                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
-                        TechCrunch AI
-                    </span>
-                    <span class="truncate">Fri, 04 Dec 2026 22:07:35</span>
-                </div>
-
-                <!-- 3-point summary box -->
-                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
-                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
-                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                        3行要約ダイジェスト
-                    </div>
-                    <ul class="space-y-2">
-                        
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    1
-                </span>
-                <span>TSMCが、旺盛なAI半導体需要に応えるため、米アリゾナ州の新工場へさらに1,000億ドルを追加投入すると発表した。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    2
-                </span>
-                <span>AI向け最先端プロセッサのサプライチェーンを北米で確固たるものにするための大規模なファブ増設計画である。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    3
-                </span>
-                <span>世界的なAIハードウェア不足の緩和に向けた前進であると同時に、地政学リスク分散の動きとして注目される。</span>
-            </li>
-            
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Footer actions -->
-            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener noreferrer" 
-                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
-                    元記事を読む
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
-                <button onclick="copyArticle(this, 'TSMC、世界的なチップ需要増に対応しアリゾナ工場に1,000億ドルを追加投資', 'https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/')"
-                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
-                        title="タイトルとURLをコピー">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                    <span>コピー</span>
-                </button>
-            </div>
-        </article>
-        
-        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
-                 data-category="海外トレンド・速報"
-                 data-title="トランプ前大統領、nvidiaファンceoへの批判から一転「違法性はない」と擁護へ"
-                 data-content="トランプ前大統領は上院銀行委員会での聴取を終えたnvidiaのファンceoについて、「明確に犯罪性はない」と発言し支持姿勢を示した。 前日の厳しい指摘から一転した発言であり、対中輸出規制や半導体産業を巡る政治的スタンスの二転三転が浮き彫りとなった。 米政界における半導体産業への圧力や貿易規制政策の行方が、今後の業界全体に大きな影響を与える可能性がある。">
+                 data-title="nvidiaのジェンセン・ファンceo、米議会での非公開公聴会で「記憶にない」を連発"
+                 data-content="nvidiaのジェンセン・ファンceoが米議会の非公開公聴会で「記憶にない」と138回、「知らない」と122回発言した。 米議会による半導体業界やaiインフラ市場の独占・支配に関する調査が背景にあり、厳しい追究が行われた様子が伺える。 巨大テック企業への規制や調査が厳しさを増す中、nvidiaのビジネスや当局の規制強化に与える影響が注目される。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -400,17 +316,17 @@
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth" target="_blank" rel="noopener noreferrer">
-                        トランプ前大統領、NVIDIAファンCEOへの批判から一転「違法性はない」と擁護へ
+                    <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" target="_blank" rel="noopener noreferrer">
+                        Nvidiaのジェンセン・ファンCEO、米議会での非公開公聴会で「記憶にない」を連発
                     </a>
                 </h3>
 
                 <!-- Source & Date -->
                 <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
-                        The Verge AI
+                        TechCrunch AI
                     </span>
-                    <span class="truncate">2026-12-04T13:45:03-05:00</span>
+                    <span class="truncate">Sat, 05 Dec 2026 16:45:11</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -425,21 +341,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>トランプ前大統領は上院銀行委員会での聴取を終えたNVIDIAのファンCEOについて、「明確に犯罪性はない」と発言し支持姿勢を示した。</span>
+                <span>Nvidiaのジェンセン・ファンCEOが米議会の非公開公聴会で「記憶にない」と138回、「知らない」と122回発言した。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>前日の厳しい指摘から一転した発言であり、対中輸出規制や半導体産業を巡る政治的スタンスの二転三転が浮き彫りとなった。</span>
+                <span>米議会による半導体業界やAIインフラ市場の独占・支配に関する調査が背景にあり、厳しい追究が行われた様子が伺える。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>米政界における半導体産業への圧力や貿易規制政策の行方が、今後の業界全体に大きな影響を与える可能性がある。</span>
+                <span>巨大テック企業への規制や調査が厳しさを増す中、Nvidiaのビジネスや当局の規制強化に与える影響が注目される。</span>
             </li>
             
                     </ul>
@@ -448,12 +364,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth" target="_blank" rel="noopener noreferrer" 
+                <a href="https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, 'トランプ前大統領、NVIDIAファンCEOへの批判から一転「違法性はない」と擁護へ', 'https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth')"
+                <button onclick="copyArticle(this, 'Nvidiaのジェンセン・ファンCEO、米議会での非公開公聴会で「記憶にない」を連発', 'https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -464,8 +380,88 @@
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="セキュリティ・倫理"
-                 data-title="doordashで大規模データ流出 — 攻撃者が「自動化aiツール」を悪用"
-                 data-content="フードデリバリー大手のdoordashがサイバー攻撃を受け、ユーザーの住所や連絡先などの個人情報が漏洩したことが判明した。 ハッカーが「自動化されたaiツール」を用いて同社システムの脆弱性を突き、内部データへアクセスしたことが発表されている。 サイバー攻撃におけるai悪用の具体的な被害事例であり、企業側のセキュリティ防衛策やai倫理・対策の刷新が急務となっている。">
+                 data-title="ブルックリンのアート施設、データ分析大手palantirのパーティ開催で猛反発を受け謝罪"
+                 data-content="ニューヨークの非営利アート施設「pioneer works」がデータ分析企業palantirのパーティを主催し激しい批判を受けて謝罪した。 軍事や監視システムへの関与が指摘されるpalantirとの提携に対し、所属アーティストの反発によりイベントの中止事態に発展。 ai・it企業の社会的評価や倫理的姿勢が、文化・アート界との関係性やスポンサーシップにまで波及していることを示している。">
+            <div>
+                <!-- Top metadata row -->
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-rose-100 dark:bg-rose-900/50 text-rose-700 dark:text-rose-300">
+                        セキュリティ・倫理
+                    </span>
+                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
+                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
+                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
+                    </div>
+                </div>
+
+                <!-- Title -->
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    <a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party" target="_blank" rel="noopener noreferrer">
+                        ブルックリンのアート施設、データ分析大手Palantirのパーティ開催で猛反発を受け謝罪
+                    </a>
+                </h3>
+
+                <!-- Source & Date -->
+                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
+                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
+                        The Verge AI
+                    </span>
+                    <span class="truncate">2026-12-05T17:46:47-05:00</span>
+                </div>
+
+                <!-- 3-point summary box -->
+                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        3行要約ダイジェスト
+                    </div>
+                    <ul class="space-y-2">
+                        
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    1
+                </span>
+                <span>ニューヨークの非営利アート施設「Pioneer Works」がデータ分析企業Palantirのパーティを主催し激しい批判を受けて謝罪した。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    2
+                </span>
+                <span>軍事や監視システムへの関与が指摘されるPalantirとの提携に対し、所属アーティストの反発によりイベントの中止事態に発展。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    3
+                </span>
+                <span>AI・IT企業の社会的評価や倫理的姿勢が、文化・アート界との関係性やスポンサーシップにまで波及していることを示している。</span>
+            </li>
+            
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer actions -->
+            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
+                <a href="https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
+                    元記事を読む
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+                <button onclick="copyArticle(this, 'ブルックリンのアート施設、データ分析大手Palantirのパーティ開催で猛反発を受け謝罪', 'https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party')"
+                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
+                        title="タイトルとURLをコピー">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    <span>コピー</span>
+                </button>
+            </div>
+        </article>
+        
+        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
+                 data-category="セキュリティ・倫理"
+                 data-title="openaiとanthropic、ネット安全の根幹を揺るがす暗号技術の「弱点」を発見"
+                 data-content="openaiとanthropicが、インターネットセキュリティを支える暗号方式の数学的弱点をそれぞれ独自に発見した。 現行の暗号システムの数理的基礎に潜む欠陥であり、両社は最先端ai開発企業として直ちに米政府に開示した。 フロンティアaiモデルの高度な能力が暗号解読に応用される懸念があり、ポスト量子暗号など新たなセキュリティ基準の策定が加速する見込み。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -480,8 +476,8 @@
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" target="_blank" rel="noopener noreferrer">
-                        DoorDashで大規模データ流出 — 攻撃者が「自動化AIツール」を悪用
+                    <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" target="_blank" rel="noopener noreferrer">
+                        OpenAIとAnthropic、ネット安全の根幹を揺るがす暗号技術の「弱点」を発見
                     </a>
                 </h3>
 
@@ -490,7 +486,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         The Verge AI
                     </span>
-                    <span class="truncate">2026-12-04T08:57:34-05:00</span>
+                    <span class="truncate">2026-12-05T14:49:32-05:00</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -505,21 +501,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>フードデリバリー大手のDoorDashがサイバー攻撃を受け、ユーザーの住所や連絡先などの個人情報が漏洩したことが判明した。</span>
+                <span>OpenAIとAnthropicが、インターネットセキュリティを支える暗号方式の数学的弱点をそれぞれ独自に発見した。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>ハッカーが「自動化されたAIツール」を用いて同社システムの脆弱性を突き、内部データへアクセスしたことが発表されている。</span>
+                <span>現行の暗号システムの数理的基礎に潜む欠陥であり、両社は最先端AI開発企業として直ちに米政府に開示した。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>サイバー攻撃におけるAI悪用の具体的な被害事例であり、企業側のセキュリティ防衛策やAI倫理・対策の刷新が急務となっている。</span>
+                <span>フロンティアAIモデルの高度な能力が暗号解読に応用される懸念があり、ポスト量子暗号など新たなセキュリティ基準の策定が加速する見込み。</span>
             </li>
             
                     </ul>
@@ -528,12 +524,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" target="_blank" rel="noopener noreferrer" 
+                <a href="https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, 'DoorDashで大規模データ流出 — 攻撃者が「自動化AIツール」を悪用', 'https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach')"
+                <button onclick="copyArticle(this, 'OpenAIとAnthropic、ネット安全の根幹を揺るがす暗号技術の「弱点」を発見', 'https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -543,25 +539,25 @@
         </article>
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
-                 data-category="LLM・生成AI"
-                 data-title="実写映像のアングルをaiで自在に変更可能に — 真偽判別を極めて困難にする最新動画生成技術"
-                 data-content="実写映像を基に、現実には存在しないカメラアングルや構図を再構成できる最新のai動画生成・編集ツールが登場した。 完全なcg生成ではなく、実在の人物や背景映像をアンカーとして変換するため、視覚的に本物と偽物の区別がつかなくなっている。 ディープフェイク対策やファクトチェック技術の高度化が求められており、映像コンテンツの信頼性維持が新たな課題となっている。">
+                 data-category="海外トレンド・速報"
+                 data-title="【インタビュー】odyssey ceoが語る、現実世界でロボットを制御する「ワールドモデル」の訓練法"
+                 data-content="aiスタートアップodysseyのceoオリバー・キャメロン氏が、ロボット制御のための「ワールドモデル」開発について語った。 自動運転開発の経験を活かし、現実世界の物理法則や環境を理解して機械を制御するaiモデルの構築に注力している。 単なるテキスト・画像生成を超えて、フィジカル空間で動作する次世代ロボティクスaiの進化と産業応用が期待される。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300">
-                        LLM・生成AI
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-purple-100 dark:bg-purple-900/50 text-purple-700 dark:text-purple-300">
+                        海外トレンド・速報
                     </span>
                     <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
                         <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
-                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
+                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
                     </div>
                 </div>
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" target="_blank" rel="noopener noreferrer">
-                        実写映像のアングルをAIで自在に変更可能に — 真偽判別を極めて困難にする最新動画生成技術
+                    <a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation" target="_blank" rel="noopener noreferrer">
+                        【インタビュー】Odyssey CEOが語る、現実世界でロボットを制御する「ワールドモデル」の訓練法
                     </a>
                 </h3>
 
@@ -570,7 +566,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         The Verge AI
                     </span>
-                    <span class="truncate">2026-12-04T07:00:00-05:00</span>
+                    <span class="truncate">2026-12-05T10:00:00-05:00</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -585,21 +581,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>実写映像を基に、現実には存在しないカメラアングルや構図を再構成できる最新のAI動画生成・編集ツールが登場した。</span>
+                <span>AIスタートアップOdysseyのCEOオリバー・キャメロン氏が、ロボット制御のための「ワールドモデル」開発について語った。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>完全なCG生成ではなく、実在の人物や背景映像をアンカーとして変換するため、視覚的に本物と偽物の区別がつかなくなっている。</span>
+                <span>自動運転開発の経験を活かし、現実世界の物理法則や環境を理解して機械を制御するAIモデルの構築に注力している。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>ディープフェイク対策やファクトチェック技術の高度化が求められており、映像コンテンツの信頼性維持が新たな課題となっている。</span>
+                <span>単なるテキスト・画像生成を超えて、フィジカル空間で動作する次世代ロボティクスAIの進化と産業応用が期待される。</span>
             </li>
             
                     </ul>
@@ -608,12 +604,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" target="_blank" rel="noopener noreferrer" 
+                <a href="https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, '実写映像のアングルをAIで自在に変更可能に — 真偽判別を極めて困難にする最新動画生成技術', 'https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat')"
+                <button onclick="copyArticle(this, '【インタビュー】Odyssey CEOが語る、現実世界でロボットを制御する「ワールドモデル」の訓練法', 'https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -624,8 +620,8 @@
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="開発・技術"
-                 data-title="claude codeに書かせた記事の作業主体をgitログではなく会話記録で特定する取り組み"
-                 data-content="aiエージェント「claude code」が執筆・修正した記事の作業担当者を、コミットログの共作者表示（co-authored-by）ではなく対話記録から検証した事例が共有された。 人間とaiの協働作業において、明確な共作者タグが付与されていない場合でも、対話ログを追跡することでaiの主導タスクを特定できることを提示した。 aiエージェントを活用した開発や執筆におけるトレーサビリティ確保や責任所在の透明化に向けた実践的な知見となる。">
+                 data-title="5大aiでmcp活用アイデアを継ぎ足しリレーした結果、各モデルの性格と挙動の差が明確に"
+                 data-content="perplexity、gemini、chatgptなど5大ai間で、被りなしのmcp（model context protocol）活用案を発案させるリレー実験が実施された。 レスポンスの傾向やllms.txtの解釈など、各aiモデル固有の発想力やプロンプト遵守能力の違いが実験を通じて浮き彫りとなった。 mcpの具体的なユースケースの模索だけでなく、複数aiの特性を活かしたマルチai連携や評価の参考として注目される。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -640,8 +636,8 @@
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://zenn.dev/tasukina/articles/claude-code-article-who-did-it-check" target="_blank" rel="noopener noreferrer">
-                        Claude Codeに書かせた記事の作業主体をgitログではなく会話記録で特定する取り組み
+                    <a href="https://zenn.dev/meshu/articles/a75aeb3da0f655" target="_blank" rel="noopener noreferrer">
+                        5大AIでMCP活用アイデアを継ぎ足しリレーした結果、各モデルの性格と挙動の差が明確に
                     </a>
                 </h3>
 
@@ -650,7 +646,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         Zenn (AIトピック)
                     </span>
-                    <span class="truncate">Fri, 04 Dec 2026 23:55:25</span>
+                    <span class="truncate">Sat, 05 Dec 2026 21:17:17</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -665,21 +661,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>AIエージェント「Claude Code」が執筆・修正した記事の作業担当者を、コミットログの共作者表示（Co-Authored-By）ではなく対話記録から検証した事例が共有された。</span>
+                <span>Perplexity、Gemini、ChatGPTなど5大AI間で、被りなしのMCP（Model Context Protocol）活用案を発案させるリレー実験が実施された。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>人間とAIの協働作業において、明確な共作者タグが付与されていない場合でも、対話ログを追跡することでAIの主導タスクを特定できることを提示した。</span>
+                <span>レスポンスの傾向やllms.txtの解釈など、各AIモデル固有の発想力やプロンプト遵守能力の違いが実験を通じて浮き彫りとなった。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>AIエージェントを活用した開発や執筆におけるトレーサビリティ確保や責任所在の透明化に向けた実践的な知見となる。</span>
+                <span>MCPの具体的なユースケースの模索だけでなく、複数AIの特性を活かしたマルチAI連携や評価の参考として注目される。</span>
             </li>
             
                     </ul>
@@ -688,12 +684,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://zenn.dev/tasukina/articles/claude-code-article-who-did-it-check" target="_blank" rel="noopener noreferrer" 
+                <a href="https://zenn.dev/meshu/articles/a75aeb3da0f655" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, 'Claude Codeに書かせた記事の作業主体をgitログではなく会話記録で特定する取り組み', 'https://zenn.dev/tasukina/articles/claude-code-article-who-did-it-check')"
+                <button onclick="copyArticle(this, '5大AIでMCP活用アイデアを継ぎ足しリレーした結果、各モデルの性格と挙動の差が明確に', 'https://zenn.dev/meshu/articles/a75aeb3da0f655')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -704,8 +700,88 @@
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="開発・技術"
-                 data-title="movable type 9とmcp（model context protocol）の連携でテンプレート修正から再構築を自動化"
-                 data-content="cms「movable type 9」とmcp（model context protocol）を組み合わせ、aiを通じたテンプレート修正からサイトの再構築までを連動させる手法が発表された。 mcpを活用することで外部のllmやaiエージェントがcmsのコンテキストを直接理解し、複雑な運用タスクを一貫して実行可能になる。 従来のwebサイト運用・管理業務をaiエージェントへ移譲する具体的な実装アプローチとして、開発者の関心を集めている。">
+                 data-title="個人エンジニアのリアルなai利用環境：geminiへの移行と最新モデルの使い分け状況"
+                 data-content="個人開発者が主要3社（openai, anthropic, google）の最新モデルアップデートを踏まえ、自身の利用環境とgeminiへのシフト状況を公開した。 プライベートでの課金状況やgithub copilotなど開発ツールとの使い分けについて、2ヶ月間の変化と実践結果が記録されている。 急速に進化する各社llmの中で、エンジニアが実際にどのサービスをどのように評価し選択しているかの現実的な視点を提供している。">
+            <div>
+                <!-- Top metadata row -->
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">
+                        開発・技術
+                    </span>
+                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
+                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
+                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
+                    </div>
+                </div>
+
+                <!-- Title -->
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    <a href="https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12" target="_blank" rel="noopener noreferrer">
+                        個人エンジニアのリアルなAI利用環境：Geminiへの移行と最新モデルの使い分け状況
+                    </a>
+                </h3>
+
+                <!-- Source & Date -->
+                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
+                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
+                        Zenn (AIトピック)
+                    </span>
+                    <span class="truncate">Sat, 05 Dec 2026 21:00:05</span>
+                </div>
+
+                <!-- 3-point summary box -->
+                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        3行要約ダイジェスト
+                    </div>
+                    <ul class="space-y-2">
+                        
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    1
+                </span>
+                <span>個人開発者が主要3社（OpenAI, Anthropic, Google）の最新モデルアップデートを踏まえ、自身の利用環境とGeminiへのシフト状況を公開した。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    2
+                </span>
+                <span>プライベートでの課金状況やGitHub Copilotなど開発ツールとの使い分けについて、2ヶ月間の変化と実践結果が記録されている。</span>
+            </li>
+            
+            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
+                    3
+                </span>
+                <span>急速に進化する各社LLMの中で、エンジニアが実際にどのサービスをどのように評価し選択しているかの現実的な視点を提供している。</span>
+            </li>
+            
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer actions -->
+            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
+                <a href="https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12" target="_blank" rel="noopener noreferrer" 
+                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
+                    元記事を読む
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+                <button onclick="copyArticle(this, '個人エンジニアのリアルなAI利用環境：Geminiへの移行と最新モデルの使い分け状況', 'https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12')"
+                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
+                        title="タイトルとURLをコピー">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                    <span>コピー</span>
+                </button>
+            </div>
+        </article>
+        
+        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
+                 data-category="開発・技術"
+                 data-title="pythonで生成ai画像のc2pa来歴を検証する：itxtと署名順序の落とし穴"
+                 data-content="pythonの標準ライブラリのみを用いて、生成ai画像に含まれるc2paマニフェストとテキストチャンク（itxt）の両方を読み込む手法が解説された。 メタデータの書き込み順序を誤ると発行者のc2pa署名が無効になる具体的条件など、実務でハマりやすい落とし穴を検証数値とともに提示。 生成ai画像の真正性・来歴検証の実務において、単なるビューア確認を超えた正確な技術的検証手順として重要である。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -720,8 +796,8 @@
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://zenn.dev/redamoon/articles/article55-adventar-mt-2026-12-05" target="_blank" rel="noopener noreferrer">
-                        Movable Type 9とMCP（Model Context Protocol）の連携でテンプレート修正から再構築を自動化
+                    <a href="https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify" target="_blank" rel="noopener noreferrer">
+                        Pythonで生成AI画像のC2PA来歴を検証する：iTXtと署名順序の落とし穴
                     </a>
                 </h3>
 
@@ -730,7 +806,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         Zenn (AIトピック)
                     </span>
-                    <span class="truncate">Fri, 04 Dec 2026 23:55:04</span>
+                    <span class="truncate">Sat, 05 Dec 2026 20:07:34</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -745,21 +821,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>CMS「Movable Type 9」とMCP（Model Context Protocol）を組み合わせ、AIを通じたテンプレート修正からサイトの再構築までを連動させる手法が発表された。</span>
+                <span>Pythonの標準ライブラリのみを用いて、生成AI画像に含まれるC2PAマニフェストとテキストチャンク（iTXt）の両方を読み込む手法が解説された。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>MCPを活用することで外部のLLMやAIエージェントがCMSのコンテキストを直接理解し、複雑な運用タスクを一貫して実行可能になる。</span>
+                <span>メタデータの書き込み順序を誤ると発行者のC2PA署名が無効になる具体的条件など、実務でハマりやすい落とし穴を検証数値とともに提示。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>従来のWebサイト運用・管理業務をAIエージェントへ移譲する具体的な実装アプローチとして、開発者の関心を集めている。</span>
+                <span>生成AI画像の真正性・来歴検証の実務において、単なるビューア確認を超えた正確な技術的検証手順として重要である。</span>
             </li>
             
                     </ul>
@@ -768,92 +844,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://zenn.dev/redamoon/articles/article55-adventar-mt-2026-12-05" target="_blank" rel="noopener noreferrer" 
+                <a href="https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, 'Movable Type 9とMCP（Model Context Protocol）の連携でテンプレート修正から再構築を自動化', 'https://zenn.dev/redamoon/articles/article55-adventar-mt-2026-12-05')"
-                        class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
-                        title="タイトルとURLをコピー">
-                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                    <span>コピー</span>
-                </button>
-            </div>
-        </article>
-        
-        <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
-                 data-category="開発・技術"
-                 data-title="脳のサイズを変えずに文明を育んだ人類に学ぶ、巨大化に頼らないllm発展モデルの提案"
-                 data-content="単なるモデルサイズ（パラメータ数）の増大や計算資源投下に頼らず、外部知性の蓄積と伝達によってllmを発展させる新たなアプローチが考察された。 人類が脳の容積を増やさずに社会的な知識共有と継承で技術を進歩させた歴史に着想を得て、aiエージェントの社会形成や構造化の重要性を論じている。 スケーリングロー依存からの脱却や、持続可能で高効率な次世代aiアーキテクチャの模索として示唆に富む内容となっている。">
-            <div>
-                <!-- Top metadata row -->
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-bold tracking-wide bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">
-                        開発・技術
-                    </span>
-                    <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
-                        <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
-                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
-                    </div>
-                </div>
-
-                <!-- Title -->
-                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://zenn.dev/shinyahayakawa/articles/9f5a6257addad2" target="_blank" rel="noopener noreferrer">
-                        脳のサイズを変えずに文明を育んだ人類に学ぶ、巨大化に頼らないLLM発展モデルの提案
-                    </a>
-                </h3>
-
-                <!-- Source & Date -->
-                <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-700/50">
-                    <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
-                        Zenn (AIトピック)
-                    </span>
-                    <span class="truncate">Fri, 04 Dec 2026 23:51:39</span>
-                </div>
-
-                <!-- 3-point summary box -->
-                <div class="bg-slate-50/80 dark:bg-slate-900/60 rounded-xl p-3.5 sm:p-4 mb-4 border border-slate-100 dark:border-slate-800">
-                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-2.5 flex items-center gap-1.5">
-                        <svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
-                        3行要約ダイジェスト
-                    </div>
-                    <ul class="space-y-2">
-                        
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    1
-                </span>
-                <span>単なるモデルサイズ（パラメータ数）の増大や計算資源投下に頼らず、外部知性の蓄積と伝達によってLLMを発展させる新たなアプローチが考察された。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    2
-                </span>
-                <span>人類が脳の容積を増やさずに社会的な知識共有と継承で技術を進歩させた歴史に着想を得て、AIエージェントの社会形成や構造化の重要性を論じている。</span>
-            </li>
-            
-            <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
-                <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
-                    3
-                </span>
-                <span>スケーリングロー依存からの脱却や、持続可能で高効率な次世代AIアーキテクチャの模索として示唆に富む内容となっている。</span>
-            </li>
-            
-                    </ul>
-                </div>
-            </div>
-
-            <!-- Footer actions -->
-            <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://zenn.dev/shinyahayakawa/articles/9f5a6257addad2" target="_blank" rel="noopener noreferrer" 
-                   class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
-                    元記事を読む
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                </a>
-                <button onclick="copyArticle(this, '脳のサイズを変えずに文明を育んだ人類に学ぶ、巨大化に頼らないLLM発展モデルの提案', 'https://zenn.dev/shinyahayakawa/articles/9f5a6257addad2')"
+                <button onclick="copyArticle(this, 'Pythonで生成AI画像のC2PA来歴を検証する：iTXtと署名順序の落とし穴', 'https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
@@ -864,8 +860,8 @@
         
         <article class="article-card group bg-white dark:bg-slate-800/90 rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/80 dark:border-slate-700/80 flex flex-col justify-between"
                  data-category="国内テック・話題"
-                 data-title="現場の雑談についていけないベテラン必見！最新ai専門用語を読み解く会話術"
-                 data-content="「コンテキスト」「サブエージェント」「ハンドオフ」など、開発現場で急増しているai関連の最新用語と概念を解き明かす解説記事が公開された。 複雑なllm・エージェント技術の用語を身近な例えやチーム内の役割に置き換えることで、直感的に理解できる実践的な会話術を提示している。 技術の移り変わりが激しいai時代において、チーム内のコミュニケーションギャップを埋め、円滑な連携を促進するためのノウハウを提供している。">
+                 data-title="qiitaの最新トレンド記事を自動生成aiポッドキャストで朝7時に配信"
+                 data-content="qiitaの前日夜のトレンド記事を要約したaiポッドキャストが、毎朝7時に自動更新・配信されている取り組みが紹介された。 通勤中などの「ながら聴き」をターゲットとし、エンジニア向け技術情報の情報収集を効率化する試み。 音声生成aiを活用した技術情報メディアの新しい配信形態および個人・コミュニティ主導のai自動化事例として参考になる。">
             <div>
                 <!-- Top metadata row -->
                 <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -874,14 +870,14 @@
                     </span>
                     <div class="flex items-center gap-1.5 text-xs bg-slate-50 dark:bg-slate-900/50 px-2.5 py-1 rounded-full border border-slate-200/50 dark:border-slate-700/50">
                         <span class="text-slate-500 dark:text-slate-400 font-medium">注目度</span>
-                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
+                        <div class="flex tracking-tight text-xs"><span class='text-amber-400'>★</span><span class='text-amber-400'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span><span class='text-slate-300 dark:text-slate-600'>★</span></div>
                     </div>
                 </div>
 
                 <!-- Title -->
                 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-3 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    <a href="https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0" target="_blank" rel="noopener noreferrer">
-                        現場の雑談についていけないベテラン必見！最新AI専門用語を読み解く会話術
+                    <a href="https://qiita.com/ennagara128/items/fa70bc27a31e660c0c4c" target="_blank" rel="noopener noreferrer">
+                        Qiitaの最新トレンド記事を自動生成AIポッドキャストで朝7時に配信
                     </a>
                 </h3>
 
@@ -890,7 +886,7 @@
                     <span class="inline-flex items-center font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300">
                         Qiita (AIタグ)
                     </span>
-                    <span class="truncate">2026-12-05T11:30:45+09:00</span>
+                    <span class="truncate">2026-12-06T10:57:04+09:00</span>
                 </div>
 
                 <!-- 3-point summary box -->
@@ -905,21 +901,21 @@
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     1
                 </span>
-                <span>「コンテキスト」「サブエージェント」「ハンドオフ」など、開発現場で急増しているAI関連の最新用語と概念を解き明かす解説記事が公開された。</span>
+                <span>Qiitaの前日夜のトレンド記事を要約したAIポッドキャストが、毎朝7時に自動更新・配信されている取り組みが紹介された。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     2
                 </span>
-                <span>複雑なLLM・エージェント技術の用語を身近な例えやチーム内の役割に置き換えることで、直感的に理解できる実践的な会話術を提示している。</span>
+                <span>通勤中などの「ながら聴き」をターゲットとし、エンジニア向け技術情報の情報収集を効率化する試み。</span>
             </li>
             
             <li class="flex items-start text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 <span class="inline-flex items-center justify-center w-5 h-5 mr-2.5 mt-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold shrink-0">
                     3
                 </span>
-                <span>技術の移り変わりが激しいAI時代において、チーム内のコミュニケーションギャップを埋め、円滑な連携を促進するためのノウハウを提供している。</span>
+                <span>音声生成AIを活用した技術情報メディアの新しい配信形態および個人・コミュニティ主導のAI自動化事例として参考になる。</span>
             </li>
             
                     </ul>
@@ -928,12 +924,12 @@
 
             <!-- Footer actions -->
             <div class="pt-2 flex items-center justify-between border-t border-slate-100 dark:border-slate-700/40 mt-auto">
-                <a href="https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0" target="_blank" rel="noopener noreferrer" 
+                <a href="https://qiita.com/ennagara128/items/fa70bc27a31e660c0c4c" target="_blank" rel="noopener noreferrer" 
                    class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-blue-700 dark:text-blue-400 dark:hover:text-blue-300 transition group-hover:translate-x-0.5 transform">
                     元記事を読む
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
-                <button onclick="copyArticle(this, '現場の雑談についていけないベテラン必見！最新AI専門用語を読み解く会話術', 'https://qiita.com/KoheiYamashita1/items/36c0185b14a7527112b0')"
+                <button onclick="copyArticle(this, 'Qiitaの最新トレンド記事を自動生成AIポッドキャストで朝7時に配信', 'https://qiita.com/ennagara128/items/fa70bc27a31e660c0c4c')"
                         class="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 px-2 py-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700/60 transition"
                         title="タイトルとURLをコピー">
                     <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
