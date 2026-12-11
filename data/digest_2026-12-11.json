@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T19:42:36.315658+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "published": "Fri, 11 Dec 2026 00:55:42 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Nvidia’s stock gives back its Huang bump entirely",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "published": "2026-12-11T04:07:13-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】After outcry, Chamberlain decides it doesn’t own your data",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published": "2026-12-10T16:59:56-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published": "2026-12-10T16:28:16-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "複数AIエージェントによる開発基盤の設計【後編：Workflow】",
+      "url": "https://zenn.dev/ahousecreate/articles/2b090831798a6a",
+      "published": "Fri, 11 Dec 2026 01:41:43 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "前編では、人間承認と権限制御、複数AIの役割分担と責任設計、共通記憶と正本管理を扱った。後編では、それらを基盤として、タスク管理、開発ループ、成果物管理と独立監査を扱う。 承認の境界と役割が定まっても、作業そのものを識別し、失敗を修正へつなぎ、完成を証拠で判定できなければ、開発は継続しない。本稿はその運用側の設計を、タスクとRevision、開発ループ、成果物と監査という三つの観点で整理する。 各図は論理的な関係を示すもので、全経路の直接通信や自動実行が実証済みという意味ではない。以下のスキーマは説明用であり、実際のAPIやDB定義ではない。 一つの開発目的に対して、実装結果を評価し、指...",
+      "category": "開発・技術",
+      "title_ja": "複数AIエージェントによる開発基盤の設計【後編：Workflow】",
+      "points": [
+        "「複数AIエージェントによる開発基盤の設計【後編：Workflow】」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "【オープンモデルの設計図 #1】100万トークンをどうさばく？ MiniMax M4の設計とコスト",
+      "url": "https://zenn.dev/_flux/articles/minimax-m4-technical-report",
+      "published": "Fri, 11 Dec 2026 01:33:18 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "こんにちは！FLUX CTOのEdwin Liです。 2.74兆パラメータ、100万トークン。MiniMax M4で私がまず気になったのは、その規模よりも、手元の計算資源でどうやってこれだけのモデルを回すのか、という点です。巨大なGPUクラスタでどこまでできるかを探る研究にも価値があります。ただ、日本でモデルを開発・運用するチームにとっては、今使える機材と予算でどこまでできるかのほうが、日々の判断に直結します。経済産業省とNEDOのGENIACが基盤モデルの開発に必要な計算資源の提供を支援しているのも、その確保が課題だからです。 MiniMaxの説明で具体的なボトルネックとして挙がるのが...",
+      "category": "開発・技術",
+      "title_ja": "【オープンモデルの設計図 #1】100万トークンをどうさばく？ MiniMax M4の設計とコスト",
+      "points": [
+        "「【オープンモデルの設計図 #1】100万トークンをどうさばく？ MiniMax M4の設計とコスト」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "脆弱性対応 Skills の思い出 〜越えられた壁と越えられなかった壁〜",
+      "url": "https://zenn.dev/sboai_tech/articles/9fb20c9b8a191e",
+      "published": "Fri, 11 Dec 2026 01:00:09 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "時は2050年、とある企業。 今日は新人研修の一環として行われる、会社の OBOG とのトークセッションの日です。 トークセッションでは新卒をいくつかの小班に分けて、班ごとに OBOG 1人と膝を突き合わせて話をします。 新人の A 君と B 君と C 君の班は、OB でもある A 君のおじいさんの D さんが担当することになりました。 トークセッションのテーマは班ごとに決めて良いことになっており、この班ではおじいさんに生成AI黎明期の脆弱性対応の思い出を語ってもらうことになりました。 B「今だとコードを手で書くことなんて一切ないですけど、2020年頃はまだ皆さん手書きだったんですよね？...",
+      "category": "開発・技術",
+      "title_ja": "脆弱性対応 Skills の思い出 〜越えられた壁と越えられなかった壁〜",
+      "points": [
+        "「脆弱性対応 Skills の思い出 〜越えられた壁と越えられなかった壁〜」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
+      "url": "https://qiita.com/OtsukaTomoaki/items/b25c1511655f4c3c91f0",
+      "published": "2026-12-11T19:42:07+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "リンクアンドモチベーションの大塚です。 この記事は リンクアンドモチベーション Advent Calendar 2026 シリーズ2の11日目です。 この記事で書くこと AI にコードを書かせるようになって、自分のチームでは実装にかかる時間が短くなりました。一方で、プルリ...",
+      "category": "開発・技術",
+      "title_ja": "AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜",
+      "points": [
+        "「AI で実装が速くなったら、レビュー待ちが残った 〜リスクで分けるPR自動承認〜」に関する最新ニュース。",
+        "Qiita (AIタグ) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    }
+  ]
+}
