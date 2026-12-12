@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T19:50:53.047090+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "category": "海外トレンド・速報",
+      "title_ja": "Zoox共同創業者による最新プロジェクトは変形可能な配送ロボット",
+      "points": [
+        "Zooxの共同創業者Tim Kentley-Klay氏が率いるHyprlabsが、変形可能な配送ロボットを発表した。",
+        "顧客から配送手数料を一切徴収しない新しいビジネスモデルの実現を目指している。",
+        "ラストワンマイルの自動化と配送コストゼロ化に向けた新たな挑戦として今後の実用化が注目される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "category": "海外トレンド・速報",
+      "title_ja": "SpaceXがデータセンター周辺に高さ約19.5mの防音壁を建設、騒音問題の解決を目指す",
+      "points": [
+        "SpaceXがColossusデータセンターの周囲に高さ64フィート（約19.5メートル）の防音壁を建設中であることが判明した。",
+        "データセンターの冷却設備等から生じる近隣住民からの騒音苦情や訴訟に対応するための物理的対策。",
+        "急増するAIデータセンターの設置に伴う周辺環境トラブルと、その具体的な抑止策の有効性が試される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "category": "海外トレンド・速報",
+      "title_ja": "SpaceX技術に着想を得た冷却系スタートアップが3億2000万ドルを調達、データセンターの省電力化へ",
+      "points": [
+        "データセンター向け新世代冷却システムを開発するKarmanが3億2,000万ドルの資金調達を実施した。",
+        "10メガワットの熱移動が可能なHPU（熱処理ユニット）により、従来型チラー5台分を代替し消費電力を10%削減する。",
+        "AI需要急増によるデータセンターの電力不足・発熱問題に対する強力な解決策として期待が集まる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "published": "2026-12-11T18:13:05-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "Googleの「SynthID Detector」がC2PAメタデータの検証に対応",
+      "points": [
+        "GoogleのAI生成物検出ツール「SynthID Detector」がC2PA標準のコンテンツ認証情報の検証に対応した。",
+        "従来の独自透水紋技術SynthIDに加え、業界標準のC2PA規格を判別できることで生成・編集履歴の追跡範囲が拡大した。",
+        "ディープフェイク対策やコンテンツの透明性向上に向けた標準規格の統合が進む重要な一歩となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "published": "2026-12-11T14:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "category": "LLM・生成AI",
+      "title_ja": "OpenAIが「GPT-6.3 Astra」を発表、映像と音声を直接理解するネイティブ処理を実現",
+      "points": [
+        "OpenAIが新フラッグシップAIモデル「GPT-6.3 Astra」のロールアウトを開始した。",
+        "静止画や文字起こしへの事前変換を行わず、映像と音声データをネイティブかつダイレクトに理解・処理できる。",
+        "リアルタイムマルチモーダル処理の飛躍的向上により、次世代AIエージェントや対話体験の質が大きく変わる。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "published": "2026-12-11T10:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "単機能スマホ「Light Phone」が進化、デジタルデトックス端末の理想形を探る",
+      "points": [
+        "機能を極限まで削ぎ落とした「Light Phone」開発チームが、ユーザーの声に応じた最小限のアップデートを継続している。",
+        "単なるスマホ離れだけでなく、真に必要な機能だけを厳選して追加する絶妙なバランス模索が続く。",
+        "AI多用・高機能化が加速する現代において、あえて機能を絞る「引き算のデバイス」需要の底固さを示している。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "ブログ記事を公開前に採点するClaude Codeスキルを作ったら、100点の記事に「30日で最低6PV」と言われた話",
+      "url": "https://zenn.dev/sneakyblog/articles/dbda1ab3e25565",
+      "published": "Sat, 12 Dec 2026 00:05:33 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "個人ブログ（WordPress）の記事を公開する前に、AIに点検・採点させる Claude Code のスキルを作りました。公開済みの記事を採点させると 70 点で、直させると 96 → 100 点になりました。ただ、同じスキルが出した「公開後30日の最低PV」の見積もりは 6 で、合格の線 30 に届きませんでした。 この記事は、作り方と設計の要点だけをまとめたものです。スキル本文・採点表・チェック用スクリプトの全文（MIT）は元記事に載せています。 環境：Claude Code（Claude Opus 5.5）、macOS、Python 3.9以上、WordPress 7.2 作った...",
+      "category": "開発・技術",
+      "title_ja": "ブログ記事を公開前に採点するClaude Codeスキルを作ったら、100点の記事に「30日で最低6PV」と言われた話",
+      "points": [
+        "WordPressブログ記事の事前点検と採点を自動化するClaude Code用スキルが開発・公開された。",
+        "文章修整によりAI採点100点を達成したものの、同スキルによる予測PV数は「最低6PV」というリアルな評価が出力された。",
+        "Claude Codeの文脈把握能力を活用したコンテンツ評価の手法と、実際の運用ノウハウとして参考になる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Copilot Automationsで定型作業を自動化する前に決める、トリガーとクレジット上限",
+      "url": "https://zenn.dev/headwaters/articles/github-copilot-automations-2026",
+      "published": "Sat, 12 Dec 2026 00:00:06 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "参考: この記事は2026年12月8日時点の公式ChangelogとDocsをもとに書いています。共有automationは順次展開中で、提供範囲は変わっている可能性があります。 Copilot Automationsは、Copilotクラウドエージェントをスケジュール、リポジトリのイベント、APIのいずれかで自動実行する機能です。 2026年6月2日に登場し、10月28日のGitHub Universe 2026でチーム向けの機能が大きく増えました。 手動でセッションを始める場合は毎回タスクを伝えます。 Automationsではタスクを一度定義すれば、トリガーが起きるたびにCopil...",
+      "category": "開発・技術",
+      "title_ja": "Copilot Automationsで定型作業を自動化する前に決める、トリガーとクレジット上限",
+      "points": [
+        "GitHub Copilotの自動実行機能「Copilot Automations」を活用した開発運用の設計ポイントがまとめられた。",
+        "スケジュールやリポジトリイベントに応じた適切なトリガー設定と、従量消費を抑えるクレジット制限の管理が必須となる。",
+        "クラウドAIエージェントによる開発自動化を安全かつ効率的にチーム導入するための重要ポイント。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "外からの目と、裏を取る参謀——AI「Mu（ミュー）」「Navi（ナビ）」「Stra（ストラ）」をチームに迎えた理由",
+      "url": "https://zenn.dev/checkme/articles/6aeeb0082772db",
+      "published": "Fri, 11 Dec 2026 23:49:58 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "1人開発の学習サイトCheckMe（チェックミー）に、役割の違う3つのAIを「チームの一員」として迎えました。数字を検証する「Mu（ミュー）」、伸ばす方向を示す「Navi（ナビ）」、裏を取って実装する参謀「Stra（ストラ）」です。 CheckMeは、古文・漢文を中心にした学習ツール集です。開発を続けるうちに関わるAIが増え、どれも「AI」と呼んでいたせいで「それはどのAIの話？」が毎日起きていました。そこで2026年12月9日、名前と役割をはっきり決めました。 Mu（ミュー）：CVO（検証責任者）。毎朝、集計データを外から読んで異常と伸びしろを指摘する Navi（ナビ）：CGO（成長責...",
+      "category": "開発・技術",
+      "title_ja": "外からの目と、裏を取る参謀——AI「Mu」「Navi」「Stra」をチームに迎えた理由",
+      "points": [
+        "個人開発の学習ツールにおいて、3つのAIエージェントに明確な名前と専門役割（検証・成長案内・実装参謀）を与えてチーム化させた。",
+        "指示内容の混同や曖昧さを防ぐため、役職（CVO, CGO等）と役割分担を定義して運用を体系化した。",
+        "複数AIを活用する開発環境における役割設計（ペルソナ定義）の具体例として示唆に富む。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ChatGPTの会話履歴が増えすぎたので、dotsに探してもらうことにした話",
+      "url": "https://qiita.com/duck_ahiru_Z/items/ac23051c92da8e33144d",
+      "published": "2026-12-12T19:32:27+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "はじめに 皆さんはChatGPTを使うとき、同じスレッドで会話を続けていますか？ 僕は話題が変わるたびに新しいスレッドを作ってしまうタイプです。 大学の課題、個人開発、資格勉強、イベントの情報収集など、何かあるたびに新しいスレッドを作っています。 その結果、以前どのスレッ...",
+      "category": "国内テック・話題",
+      "title_ja": "ChatGPTの会話履歴が増えすぎたので、dotsに探してもらうことにした話",
+      "points": [
+        "話題ごとに新スレッドを作成した結果、肥大化したChatGPTの会話履歴を「dots」を用いて横断検索・整理した事例。",
+        "過去の課題やコード、調査内容などの埋もれたナレッジをスムーズに再利用する環境を構築した。",
+        "AIチャットツールの日常利用で誰もが直面する「スレッド乱立・履歴散逸問題」に対する具体的な解決策。"
+      ],
+      "importance": 2
+    }
+  ]
+}
