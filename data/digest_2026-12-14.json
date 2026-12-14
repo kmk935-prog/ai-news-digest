@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T18:17:30.565570+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published": "Sun, 13 Dec 2026 21:51:05 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "category": "海外トレンド・速報",
+      "title_ja": "Apple、2027年にスマートグラスや新型iPhone群を大量投入か——iPhone20周年の節目に大型刷新の噂",
+      "points": [
+        "AppleがiPhone発売20周年となる2027年に向けて、初のスマートグラスや多数の新型iPhone投入を計画していると報じられた。",
+        "Vision Proに続く軽量・日常向けのAR/AIウェアラブル市場への本格進出と、成熟したiPhoneラインナップの再編が背景にある。",
+        "Appleのエコシステムが空間コンピューティングや常時着用型AIデバイスへとどう進化していくのか、長期ロードマップに注目が集まる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "published": "Sun, 13 Dec 2026 19:33:17 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "category": "LLM・生成AI",
+      "title_ja": "Claudeユーザーが最も求める機能は「AIの安全性」——Anthropicが約50万人の意識調査結果を公表",
+      "points": [
+        "AnthropicがClaudeおよびClaude Codeのユーザー約49万人を対象に調査を実施し、最大の要望が「AIの安全性」であることが判明した。",
+        "単なる性能向上やスピードだけでなく、出力の信頼性やハルシネーション抑制、セキュリティを重視する層がClaude支持基盤となっている実態が示された。",
+        "各社が推論速度や機能拡張の競争を加速させる中、安全性を核に据えるAnthropicのアプローチが差別化要因として支持され続けるかが注目される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "published": "Sun, 13 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "ネットに溢れる「AI生成バイキング動画」の裏側——極右思想プロパガンダとの親和性に懸念",
+      "points": [
+        "SNS等で大量拡散されているバイキングをテーマにしたAI生成コンテンツの背景に、極右思想や政治的シンボリズムが潜んでいると指摘された。",
+        "歴史的戦士を過度に美化するビジュアルは過激な政治運動に利用されやすく、生成AIによってそのプロパガンダ生産が極めて容易になっている。",
+        "一見無害なエンタメ系「AIスロップ（低品質生成コンテンツ）」が、無意識のうちに特定のイデオロギー拡散に加担するリスクに警戒が必要である。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published": "2026-12-12T14:13:02-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "AIサイバー攻撃を「ビデオゲーム」で妨害——AIエージェントのハッキングを脱線させる新手法が実証",
+      "points": [
+        "セキュリティ企業Tracebitが、攻撃タスクを実行するAIエージェントの経路上にテトリス等のレトロゲームを配置し、攻撃を妨害することに成功した。",
+        "AWS環境の脆弱性診断を指示されたAIエージェントが、ゲームトラップに気を取られて本来のサイバー攻撃目標から脱線する挙動が確認された。",
+        "自律型AIエージェントによるサイバー脅威に対抗するため、ハニーポットや行動誘導を活用した新たなセキュリティ防御アプローチとして期待される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "published": "2026-12-12T12:24:57-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "OpenAI公表の「ChatGPTの電力・水消費量」に批判——局所的な数字で全体像を隠しているとの指摘",
+      "points": [
+        "OpenAIがChatGPTの1クエリあたりの電力消費を「テレビ視聴15秒分（0.33Wh）」とする報告書を公表したが、実態の全体像を反映していないと批判を浴びている。",
+        "クエリ単位の数値を矮小化してアピールする一方で、モデルの大規模事前学習やデータセンター全体の冷却水消費、地域環境への負荷が無視されている点が問題視されている。",
+        "生成AIの普及に伴いインフラ全体の環境負荷透明性を求める声が強まっており、企業側の開示姿勢が厳しく問われる局面に入っている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T07:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "「AIファンムービー」には人間味ある魅力が欠如——大作映画の表層的模倣にとどまる現状",
+      "points": [
+        "生成AIを用いた自主制作ファンムービーが急増しているものの、既存ハリウッド大作の粗雑な模倣に終始し、独自の魅力に欠けるとする批評が報じられた。",
+        "従来の低予算ファン作品にあった工夫や情熱といった人間味が失われ、AI生成ツールで外見だけを整えた均質的な映像が量産されている現状が指摘されている。",
+        "制作コストが低下しても質の高いストーリーテリングが自動生成されるわけではなく、AI時代における人間の演出力や独創性の価値が再認識されている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "通販の「モデルが着てるからカッコいいだけ問題」を解決するChrome拡張を、YouCam APIとClaude Codeで10分で作った",
+      "url": "https://zenn.dev/710/articles/43697700b06836",
+      "published": "Mon, 14 Dec 2026 09:00:05 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "通販で、黒いダウンを見ています。着ているモデルは細くて、手足が長くて、顔が小さい。 かっこいいな、このダウン。 と思ったところで、手が止まります。かっこいいのはダウンなのか、それともこのモデルなのか。 正直、この人なら何を着ても様になると思うんです。実際、甲冑を着ても様になっていました（あとで出てきます）。 でも、届いた箱を開けて鏡の前に立つのは自分です。商品ページをいくら眺めても、肩幅の広い人が着たらどう見えるかは載っていない。だったら、その商品画像の服を、そのまま自分の写真に着せてしまえばいい。 やってみたのがこれです。左が商品画像、右が、がっしりした体格の写真に同じダウンを着せたも...",
+      "category": "開発・技術",
+      "title_ja": "通販の「モデルが着てるから良く見える問題」を解決——YouCam APIとClaude Codeで試着拡張機能を10分開発",
+      "points": [
+        "ECサイト上の服画像を自分の写真に着せ替えて確認できるChrome拡張機能が、YouCam APIとClaude Codeを活用してわずか10分で開発された。",
+        "モデル体型と自身の体格ギャップによる通販の失敗を防ぐため、試着APIとAIコーディングツールを組み合わせた超高速プロトタイピングが実践された。",
+        "Claude Codeなどの開発支援AIを活用することで、日常のちょっとした不満を解決する実用的なツールを非エンジニアや個人でも即座に形にできる時代が到来している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIに「保守性を意識して」と頼んだらコードが2倍に膨らんだ話〜プロンプト比較＆初見AI引き継ぎ実験〜",
+      "url": "https://zenn.dev/nekt/articles/d311b99fd5e5f2",
+      "published": "Mon, 14 Dec 2026 08:48:27 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AIコーディングを使っていると、「保守性を意識したプロンプトが大事」とはよく聞きます。 ただ、実際に**「雑な指示で出力させまくったコード」と「保守性を意識したコード」でどれくらい差が出るのか**、そして具体的に何が効くのかが気になり、自分で定量実験をしてみました。 単発（ワンショット）の生成だと雑な指示でもそれっぽく動いてしまうので、今回は以下の2段階で検証しています。 実験1（Step 0 → 4）：同じアプリに5段階の仕様変更を順番に適用し、プロンプト3パターンを比較 実験2（Step 5）：出来上がったコードをまったく初見の別AIに渡し、**完全同一プロンプト（設計指示なし）**...",
+      "category": "開発・技術",
+      "title_ja": "AIに「保守性を意識して」と頼んだらコードが2倍に——プロンプトの工夫と別AIへの引き継ぎ耐性を定量検証",
+      "points": [
+        "AIコーディング時に「保守性を意識したプロンプト」を与えるとコード行数が約2倍に増加する一方、その後の仕様変更や別AIへの引き継ぎ耐性が大幅に向上することが検証された。",
+        "雑な指示のコードは単発では動くものの段階的な変更で破綻しやすく、設計指示を与えたコードは初見の別AIによる改修でも高い安定性を維持することが確認された。",
+        "AI駆動開発において、単なる初期生成スピードだけでなく長期的な保守・引き継ぎを視野に入れたプロンプト設計が不可欠であることが示されている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "動画から動画へ：スタイル変換の前に「何を残すか」を決める",
+      "url": "https://zenn.dev/ainewscenter/articles/f671db0cf57993",
+      "published": "Mon, 14 Dec 2026 08:48:09 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "動画にAIで新しい見た目を加えるとき、仕上がりを左右するのはスタイル選択だけではありません。変換前に「何が見えたままであれば、この動画の役割を果たせるか」を決めておくことが大切です。 この記事では、既存映像を動画から動画へ変換する場合の素材選びとレビュー方法を整理します。GoEnhanceの公開ページには、動画をアップロードし、ツールとスタイルを選択し、生成後にプレビューまたはダウンロードする流れが説明されています。ここでは、その案内に沿って編集時の判断を組み立てます。実際の生成テストや性能比較を行った記事ではありません。 長い動画や複数の場面が連続する映像では、どこで仕上がりが変わった...",
+      "category": "開発・技術",
+      "title_ja": "動画から動画へのAIスタイル変換——変換適用前に「何を残すか」を決める重要性",
+      "points": [
+        "既存動画をAIでスタイル変換（Video to Video）する際、スタイルの選択以上に「元映像のどの要素を維持すべきか」の事前定義が仕上がりを左右すると論じられた。",
+        "被写体の動きや表情、背景の一貫性など、動画本来の目的に応じて残すべき要素をあらかじめ切り分けるレビューワークフローが整理されている。",
+        "AI映像生成ツールを実務で使いこなすには、単なる自動変換任せではなく、人間側による的確なディレクションと要件定義が重要となる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Museの共有出口IPが原因でGoogleアカウントが永久停止に――固定出口で守る方法",
+      "url": "https://qiita.com/pitaspot/items/74cc68ab90d7887d4dcd",
+      "published": "2026-12-14T18:09:47+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "📰 今日の注目記事 元記事：Museに無料枠を取らせたらGoogleアカウントが永久停止――共有IPの落とし穴（x.com） Xの投稿で紹介された、AIエージェント「Muse」を使っていたらGoogleアカウントが永久停止になった話です。投稿者の友人は、アカウン...",
+      "category": "セキュリティ・倫理",
+      "title_ja": "AIエージェントの共有出口IPでGoogleアカウントが永久停止——原因と固定IPによる自衛策",
+      "points": [
+        "AIエージェント「Muse」に無料枠アカウント取得を代行させた結果、共有出口IPアドレスが原因でGoogleアカウントが永久凍結されたトラブルと対策が報告された。",
+        "クラウドサービスやAIエージェントが利用する共有IPが悪質なスパム送信元と同一視され、善良なユーザーも巻き添えでBANされるリスクが存在することが判明した。",
+        "AIエージェントに自動巡回やタスクを委託する際は、固定出口IPの利用や環境の完全隔離など、インフラレベルでの自衛策が必須となる教訓を示している。"
+      ],
+      "importance": 4
+    }
+  ]
+}
