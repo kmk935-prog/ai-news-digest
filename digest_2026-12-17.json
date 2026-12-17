@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T10:41:48.641979+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "published": "Thu, 17 Dec 2026 01:09:22 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "category": "海外トレンド・速報",
+      "title_ja": "MetaのAI「Muse」が画像・動画生成に対応、ホリデー期のコンテンツ拡散へ",
+      "points": [
+        "MetaのAIエージェント「Muse」に画像および動画の生成機能が追加され、傘下のSNSアプリで共有可能になった。",
+        "ユーザーが手軽にリッチメディアを作成できるようになった一方、粗製濫造されるAIコンテンツの急増も懸念されている。",
+        "日常的なSNS体験への生成AI統合が進む中、プラットフォーム側のモデレーション体制が改めて問われる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "published": "Thu, 17 Dec 2026 00:21:58 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "OpenAIとAnthropicの元研究者が告発、競争激化で安全基準を緩和か",
+      "points": [
+        "OpenAIとAnthropicの元研究者らが、両社が市場競争と商業的圧力からAIの安全基準を歪めていたと宣誓供述した。",
+        "企業の自律的な安全評価体制が、財務的インセンティブや激しい主導権争いによって形骸化している実態が浮き彫りになった。",
+        "フロンティアモデルを開発する主要企業に対し、外部規制や第三者監査の義務付けを求める議論が一段と強まる見通しだ。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "published": "Wed, 16 Dec 2026 22:01:11 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "Google、サイバー防衛特化型の最先端モデル「Titanium」を発表",
+      "points": [
+        "Googleは、重要インフラのゼロデイ脆弱性検出を支援する同社初のサイバーセキュリティ専用フロンティアモデル「Titanium」を発表した。",
+        "高度な脅威分析能力を備えており、研究者による未知の脆弱性特定など実際の防御活動で成果を上げているという。",
+        "攻撃側と防御側の双方がAIを活用するサイバー戦において、防衛基盤の自動化・高度化を牽引する技術として注目される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "published": "2026-12-16T13:30:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "MetaのスマートグラスでAI「Muse」との音声対話が可能に、米国でベータ提供開始",
+      "points": [
+        "Metaは米国にて、スマートグラスからウェイクワードでAI「Muse」を起動し音声対話できるベータ機能の提供を開始した。",
+        "ショッピング中に視界に入った商品のセール通知を設定するなど、カメラ視覚情報と連携したハンズフリーアシスタントを実現する。",
+        "ウェアラブル端末が単なる撮影機器から、常時接続型マルチモーダルAIインターフェースへと本格進化し始めている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "published": "2026-12-16T13:20:59-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "Google、教育機関向け検索での「AI要約」強制表示を撤回、FTCとの和解受けて",
+      "points": [
+        "Googleは米連邦取引委員会（FTC）との和解に基づき、教育向け製品におけるAI概要機能の強制適用方針を撤回した。",
+        "学校の管理者は、AI要約を含まない従来のシンプルな検索バージョンを任意で選択できるようになる。",
+        "教育現場での誤情報リスクや児童保護への配慮が重視され、Big TechによるAI機能の画一的押し付けに見直しが迫られている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "published": "2026-12-16T11:33:19-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "category": "開発・技術",
+      "title_ja": "OpenAI幹部が提唱、「実用化フェーズのAIエージェントはもっとシンプルに設計すべき」",
+      "points": [
+        "OpenAIのエージェント部門責任者が、実業務をこなすAIエージェントの開発には過度な複雑化を排したアプローチが必要と主張した。",
+        "多段フレームワークや抽象化を重ねるよりも、実タスクの完了精度に直結するシンプルな実装が重視され始めている。",
+        "誇大広告（ハイプ）の時期を過ぎ、本番環境で堅牢に動作するエージェント設計のベストプラクティスが再定義されている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "今日の技術トレンド",
+      "url": "https://zenn.dev/bambampurin/articles/2026-10-05-tech-daily",
+      "published": "Wed, 16 Dec 2026 22:03:20 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "本日の技術トレンドでは、エンタープライズ領域における「自己改善・自己進化型AIエージェント」の実用化、OpenAI DevDay 2026および同社によるAstral買収に伴うPython開発ツールの標準化、そしてNext.jsやVercelを標的とした重大なセキュリティ脆弱性の発覚が主要な注目トピックとなっています。 国内およびグローバルのAI市場において、AIエージェントの実用化と高度化が加速しています。リコーは「RICOH オンプレLLMスターターキット」のエッジモデルに自己改善型AIエージェント「Hermes Agent」を搭載したことを発表し、富士通も業務を通じて自律的に学び続...",
+      "category": "国内テック・話題",
+      "title_ja": "自己進化型AIエージェントの業務導入とNext.js/Vercel脆弱性への警戒",
+      "points": [
+        "エンタープライズ領域における「自己学習型AIエージェント」の実装加速と、主要ウェブ基盤の重大脆弱性が注目トピックとなった。",
+        "国内でもリコーや富士通などが業務を通じて自律成長するエージェントを投入し、企業DXを次のステージへ引き上げている。",
+        "AIエージェント活用が進む一方で、それらを支えるモダンWebフレームワークのセキュリティ堅牢化が不可欠となっている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "PRレビューを楽にするはずが、Issueを書いて寝たらClaude Codeがマージしてる仕組みになってた",
+      "url": "https://zenn.dev/helloworld/articles/975facd59aa968",
+      "published": "Wed, 16 Dec 2026 22:00:06 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "チームで開発してると PR の確認で止まる PR が来たら Claude がレビューして E2E まで流して、合格かどうか教えてくれたら楽。マージは人間が押す。それを作るつもりだった 酔いながら作ってたら、Issue を書くと Claude がコードを書いてマージまでするものができてた。PR を待つはずが Claude が PR を出してる。逆 できたものはこう動く。Issue にやりたいことを書く。Claude が完了条件の案を出してくるので読んで承認する。あとは寝てても PC を閉じてても GitHub Actions の上で進んで、テストもレビューも通ったらマージされる 人間が差分...",
+      "category": "開発・技術",
+      "title_ja": "Issueを書くだけで自律実装からマージまで完結、Claude Code×GitHub Actionsの衝撃",
+      "points": [
+        "GitHub Issueに要件を書いて承認するだけで、Claude Codeが実装・テスト・レビュー・自動マージまで完了する仕組みが共有された。",
+        "開発者が寝ている間にバックグラウンドで自律開発が完了し、人間がレビューを待つのではなくAIがPRを発行する逆転現象が起きている。",
+        "コーディングエージェントへの権限移譲が進み、エンジニアの主業務が「要件定義と承認」へ急速にシフトすることを示唆している。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ハーネスにトークンを投資する — チーム開発で考えていること",
+      "url": "https://zenn.dev/zozotech/articles/aeb3beabcc3697",
+      "published": "Wed, 16 Dec 2026 22:00:05 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "🎄 本記事は ZOZO Advent Calendar 2026 シリーズ 1 の 17 日目の記事です。 昨日は kamikosan さんの推薦のデータ作りを例に、ML エンジニアに便利な ClickHouse の機能を紹介するでした。 こんにちは。ZOZO でバックエンドエンジニアをしている taqunium です。Zenn に記事を書くのは、これが初めてです。アドベントカレンダーの記事として、ふだん考えていることをまとめてみました。 AI エージェントと開発していると、「今週の利用枠、まだ残っているな」「もう足りないな」と考えることがあります。私はそこで、もう一歩だけ先を考えるよう...",
+      "category": "開発・技術",
+      "title_ja": "AIエージェント活用の真価は「ハーネス（検証環境・外枠）へのトークン投資」にあり",
+      "points": [
+        "ZOZOのエンジニアが、チーム開発においてAIエージェントを制御する「ハーネス」へトークンを投資する設計思想を解説した。",
+        "単なるコード生成に枠を消費するのではなく、テストや制約定義などAIを正しく自律走行させるための環境整備に枠を使う重要性を提唱する。",
+        "AIエージェントを本格導入する開発現場において、トークン消費効率と開発品質を最大化する実務的な指針として有益だ。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Wikipediaの自前サーバー約2,500台とハードウェア費3倍：部品不足とボット負荷を分けて整理",
+      "url": "https://qiita.com/quotidia/items/61becf693a24312ab114",
+      "published": "2026-12-17T10:31:07+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 Wikipediaを支えるハードウェアの費用が2025年12月から3倍になった理由として、運営するWikimedia Foundationが挙げたのは、AIデータセンターの台頭による部品の世界...",
+      "category": "ビジネス・導入",
+      "title_ja": "Wikipediaのサーバー費用が3倍に急増、AIブームによる部品不足とクローラー負荷の真相",
+      "points": [
+        "ウィキメディア財団のハードウェア維持費用が3倍に跳ね上がり、AI特需による部品高騰とボット負荷の構造が整理・分析された。",
+        "AIデータセンター建設ラッシュによる部品不足に加え、LLM学習用ボットによる過剰なクローリング負荷が自前インフラを圧迫している。",
+        "AI産業の急成長が、オープンウェブを支える非営利インフラの持続可能性を脅かすという深刻な構造問題が浮き彫りになっている。"
+      ],
+      "importance": 4
+    }
+  ]
+}
