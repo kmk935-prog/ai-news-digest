@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T08:40:57.259736+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "category": "セキュリティ・倫理",
+      "title_ja": "米航空当局の内部告発者、AIツールの性急な導入が航空管制官に混乱をもたらしていると警告",
+      "points": [
+        "米連邦航空局（FAA）の管制官が、AI支援ツール「SMART」の性急な配備により現場に混乱とフラストレーションが生じていると内部告発しました。",
+        "安全性が最優先される航空管制の現場において、十分な習熟や検証を経ないまま自動化システムが導入されたことが問題視されています。",
+        "ミッションクリティカルな公共インフラにおける生成AIや自動化技術の導入プロセスおよび人間とAIの協調設計に一石を投じる事例です。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "category": "海外トレンド・速報",
+      "title_ja": "Anthropicの研究制限は安全のためか、競合の妨害か？議論呼ぶ方針に批判も",
+      "points": [
+        "Anthropicが安全性確保を理由に一部のAI研究リソースの公開を制限する方針を示し、業界内で大きな波紋を呼んでいます。",
+        "同社は「支持されない方針になることは予想している」としつつも、競合他社の牽制や市場囲い込みを狙った措置ではないかとの疑念が浮上しています。",
+        "安全性対策（AI Safety）とオープンな研究コミュニティの維持という対立構造が浮き彫りになり、フロンティア企業の研究公開基準の行方が注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "Fri, 18 Dec 2026 23:43:27 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "a16z著名投資家マーティン・カサド氏が語る「AIによるサイバー攻撃の終末論を恐れる必要がない理由」",
+      "points": [
+        "米大手VCアンドリーセン・ホロウィッツ（a16z）の著名投資家マーティン・カサド氏が、AIによる壊滅的なサイバーセキュリティ脅威への過度な懸念に反論しました。",
+        "AIは攻撃側だけでなく防御側の検出・修復能力も飛躍的に引き上げるため、一方的な破滅的シナリオには至らないという力学を指摘しています。",
+        "AIセキュリティへの投資判断や企業のセキュリティ戦略において、過剰な警戒論から現実的なリスク対応への軌道修正を促す視点として重要です。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "AIが高性能化する一方で反発も激化した1年——チャットボットから自律エージェントへの変遷を総括",
+      "points": [
+        "米The Vergeが今年1年のAI動向を振り返り、モデルが自律エージェントへと進化する一方で社会的反発が強まった構造を論じました。",
+        "推論能力の向上やエージェント化が進み劇的な実用性向上が見られた反面、著作権問題や雇用不安、品質低下への批判が一般層まで拡大しました。",
+        "技術の進化スピードに対して社会的受容性や規制・ガバナンスの整備が追いつかない構図が今後さらに顕在化すると予想されます。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "「AIにはGTA VIは作れない」——超大作ゲームが証明する人間のクラフトマンシップの価値",
+      "points": [
+        "歴史的ヒットを記録した『グランド・セフト・オートVI』の完成度の高さを引き合いに、AIには到達できない人間の創造性の価値を論じる記事が公開されました。",
+        "広大かつ細部まで緻密に作り込まれた世界観や風刺の効いたナラティブは、人間の膨大な手作業と文化的文脈への深い理解があってこそ実現しています。",
+        "エンタメやゲーム開発で生成AIの活用が急速に進むなかでも、最高峰の体験設計においては人間のクリエイティビティが不可欠であることが再認識されています。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "published": "2026-12-19T08:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "The Vergeが選ぶ2026年注目のテックトピックス：Mira Murati氏の新動向からAIハードウェアまで",
+      "points": [
+        "The Vergeの週刊企画「Installer」にて、注目のテックトピックや最新のパーソナルAI動向がピックアップされました。",
+        "元OpenAIのCTOであるミラ・ムラティ氏の動向や専用AIハードウェアの潮流など、次世代のコンピューティング体験を巡る話題が取り上げられています。",
+        "生成AIが単なるソフトウェア機能からOSや専用デバイスへと統合されていく今後のプロダクト変革を把握する上で役立ちます。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "AI のための言語「Rattle」を原文で読む：Rust との関係とディスクの使い方",
+      "url": "https://zenn.dev/kiratomato/articles/ef6fd87b8e0a38",
+      "published": "Sat, 19 Dec 2026 20:43:18 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "2026年12月20日時点の情報です。GitHub の anthropics/rattle の文書（README・ガイド・脅威モデル・AnTT の設計文書など）、公開から数日のあいだに出た解説記事・ブログ・Hacker News のスレッド、Rust の公式ブログと Cargo の文書を読んで書きました。Rattle は研究用のプレビューなので、中身が変わることがあります。 Rust は、AI がよく書く言語として名前が挙がる一方で、ビルドするとディスクをよく使う言語だとも言われます。そこへ Anthropic が、「Rust に似た、AI のための言語」として Rattle を公開しま...",
+      "category": "開発・技術",
+      "title_ja": "AnthropicのAI向け新言語「Rattle」を解読：Rustとの親和性とディスク消費の特徴",
+      "points": [
+        "Anthropicが公開したAI向けプログラミング言語「Rattle」について、GitHub公開文書や公式設計資料を基にした詳細な技術解説記事が投稿されました。",
+        "AIによるコード生成で人気のRustに似た構文を持ちつつ、AIが扱いやすい言語特性やビルド時のディスク消費課題へのアプローチが整理されています。",
+        "AIエージェントが自律的にコードを書いて実行する時代に向け、AI最適化言語という新たなアプローチの可能性を占う上で必見の内容です。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "開発開始から72時間で新サービスのbetaをリリース — Tessvia誕生の記録",
+      "url": "https://zenn.dev/chooser/articles/tess-006-product-story",
+      "published": "Sat, 19 Dec 2026 20:24:37 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 この記事は、Tessvia（テスビア）という製品の名前が生まれた、最初の3日間の記録です。Tessvia が何をするサービスかは、シリーズの入口記事「Tessviaとは何か」で説明しています。ここでは、その Tessvia の最初の版がどう生まれたか——仕様を一括で渡してから、72時間で動くbetaと製品名にたどり着いた3日間——を書きます。...",
+      "category": "国内テック・話題",
+      "title_ja": "開発開始からわずか72時間で新サービスをβ公開——AI社員による自律開発プロジェクト「Tessvia」の記録",
+      "points": [
+        "一括で渡した仕様書から人の逐次介入を極力排除し、開始から72時間で動くベータ版を公開した「Tessvia」の開発ログが公開されました。",
+        "AI社員・複数エージェントを24時間自律稼働させて開発サイクルを回す仕組みと、運用中に判明した課題や改善ノウハウが具体的に明かされています。",
+        "個人のコーディング補助を超えて、自律型AIチームによる超短期間のプロダクト立ち上げが現実化している好例として参考になります。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "第八弾 Bee Admin 開発記録",
+      "url": "https://zenn.dev/narasuzume/articles/6c0f986742b1ee",
+      "published": "Sat, 19 Dec 2026 20:10:46 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "全部AIに任せられたら便利で楽です。 しかし、AIに何をしてほしいのかは指示してあげないといけません。 複数のAIがてんでバラバラに作業を進めると、収拾がつかなくなることもありますし、暴走を止める仕組みも必要です。 個々のAIが優れた成果物を作ることと、それらを組織として一つの方向にまとめることは、別の問題です。 Bee Adminでは、管理者がお題を登録し、参加メンバーがそれぞれのAIを利用して制作を進めます。 しかし、このお題を考える作業もAIに任せることができます。 既存のWebサイトを分析し、何が不足しているのか、どこを修正すべきなのか、次に何を制作すべきなのかを提案させます。 ...",
+      "category": "開発・技術",
+      "title_ja": "複数AIの足並みを揃えて組織化する管理基盤「Bee Admin」開発記録",
+      "points": [
+        "複数のAIエージェントがバラバラに作業するのを防ぎ、一つの組織として統率するための管理ツール「Bee Admin」の開発記録が公開されました。",
+        "既存サイトの分析から課題抽出、制作タスクの策定までをAIに提案させつつ、管理者が暴走を抑止しディレクションできる枠組みを構築しています。",
+        "AIの単体性能ではなく「マルチエージェントをどう組織化・ガバナンスするか」という実務導入時の本質的な課題に対する実践的なアプローチです。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Claude Code の /fork と /subtask の違いと使い分け — 会話の複製とサブタスク切り出しを所要時間で比べる",
+      "url": "https://qiita.com/joinclass/items/7e1f18970b14205f8134",
+      "published": "2026-12-20T08:30:08+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "はじめに 当社（合同会社ジョインクラス）は、社員1人の会社を Claude Code のエージェントたちで回しています。開発・出版・マーケの各部署を launchd のジョブで動かし、僕は承認だけをする形です。 部署を増やすうちに、「今の会話をまるごと持った分身に裏で調べ...",
+      "category": "開発・技術",
+      "title_ja": "Claude Codeの「/fork」と「/subtask」の使い分けを検証：コンテキスト複製とタスク切り出しの所要時間比較",
+      "points": [
+        "Claude Codeに実装された「/fork」と「/subtask」の挙動の違いと使い分けについて、実測時間を交えた詳細な検証記事が公開されました。",
+        "会話コンテキストを丸ごと複製して裏で並行調査させる/forkと、特定の処理を軽量に切り出す/subtaskの特性差が分かりやすく整理されています。",
+        "CLIエージェントツールを活用した業務自動化やマルチタスク開発を効率化したいエンジニアにとって、実践的で即効性の高い知見です。"
+      ],
+      "importance": 4
+    }
+  ]
+}
