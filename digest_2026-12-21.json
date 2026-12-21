@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T09:01:08.414892+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "\"If it replaces human creativity, then there's a problem.\"",
+      "category": "海外トレンド・速報",
+      "title_ja": "映画『デューン』監督が断言「作中にAIは一切使用していない」",
+      "points": [
+        "映画『デューン』シリーズの監督が、作品内で生成AI技術を一切使用していないことを明言した。",
+        "人間のクリエイティビティや表現力がAIに置き換えられることに対する強い懸念が背景にある。",
+        "エンターテインメント業界におけるAI活用の是非や、クリエイターの権利・価値を巡る議論が深まりそうだ。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The House could take up the bill on Monday.",
+      "category": "海外トレンド・速報",
+      "title_ja": "米上院がAI向け先端半導体の新たな輸出規制法案を可決",
+      "points": [
+        "米上院がAI分野で用いられる最先端半導体の輸出管理を強化する新しい法案を可決した。",
+        "国家安全保障や技術覇権を巡る国際的な緊張の高まりが背景にあり、法案は下院へと送られる。",
+        "グローバルなAIハードウェア供給網や関連企業の事業戦略に大きな影響を与える注目の動向である。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "俳優ティモシー・シャラメが人気番組でAIへの「ガードレール設定」を強く訴える",
+      "points": [
+        "俳優のティモシー・シャラメが「Saturday Night Live」出演時、AI業界へ規制や安全策の導入を呼びかけた。",
+        "表現者の権利防衛やAIの急速な発展に伴う悪用・無秩序な利用への危機感が背景にある。",
+        "著名人による訴えが、今後のAI規制や倫理的ガイドライン策定に向けた世論形成に寄与する可能性がある。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "published": "2026-12-20T06:59:15-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "category": "LLM・生成AI",
+      "title_ja": "OpenAIが未解決の難問「ミレニアム懸賞問題」をAIで解決したと発表",
+      "points": [
+        "OpenAIが、数学界の最難関とされる「ミレニアム懸賞問題」の1つを自社AIによって解決したと発表した。",
+        "世界最高峰の数学者たちが数十年解けなかった問題を最新AIが攻略した画期的な技術的偉業である。",
+        "検証が進めば、高度な学術研究や科学的探求におけるAIの有用性が決定づけられる。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T10:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "AIが劇的進化した1年、同時に社会的反発と懸念も過去最大に",
+      "points": [
+        "今年のAI動向を振り返り、AI技術の飛躍的進化と世論からの強い反発が同時に起きた1年であったと分析された。",
+        "単なる対話型チャットから自律型エージェントへの進化の一方で、著作権や雇用問題への批判が強まった。",
+        "高機能化するAIの社会実装と、法的・社会的合意形成のバランスをとることが今後の重要課題となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "published": "2026-12-19T09:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "超大作ゲーム『GTA VI』をAIで作ることは不可能な理由",
+      "points": [
+        "歴史的ヒットを記録するゲーム『Grand Theft Auto VI』における人間の手仕事の重要性が指摘された。",
+        "同作の価値は人間の開発者が作り込んだ緻密なディテールにあり、現在の生成AIでは代替不可能とされる。",
+        "ゲーム制作でのAI導入が進む中でも、人間のクリエイティビティの本質的価値が改めて認識されている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "CYCOMPE 2026 参加記",
+      "url": "https://zenn.dev/nkmak/articles/cycompe-2026-retrospective",
+      "published": "Sun, 20 Dec 2026 22:24:50 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "2026年12月19日にサイバーエージェントが開催した、Go のバックエンドのハッカソン CYCOMPE 2026 に参加し、67人中11位でした。この記事では、AIにどんな戦略を与えて開発したかを、前日までの準備と当日に追加した戦略に分けて振り返ります。 早くアウトプットしたかったので、どうすればよかったかの振り返りはまた別記事に書くかもしれません。 67人中11位 あと1つ上の順位で入賞できたので悔しい！！(セキュリティ対策が抜けてた😭) スコアとして評価されたベンチマークは合計で18個あり、その中でボーナス点を除くと18件中15件で満点を取れました！ ただ、実装スピードのボーナスや...",
+      "category": "開発・技術",
+      "title_ja": "ハッカソン「CYCOMPE 2026」参加記：AI戦略を活用した爆速開発の実践",
+      "points": [
+        "サイバーエージェント主催のGoバックエンドハッカソンにて、AIを活用した開発戦略で11位を獲得した記録。",
+        "事前にAIへ与えるプロンプトや開発戦略を組み立て、多くのベンチマークで満点を獲得する成果を出した。",
+        "開発現場や競技プログラミングにおいて、AIとの高度な協調設計とセキュリティ対策の重要性が浮き彫りになった。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "ザレンバ予想を解く。自作の「ϟ数」とAIで、7の100乗まで連分数の商を5以下にしてみた",
+      "url": "https://zenn.dev/0629/articles/ea4144fc66542c",
+      "published": "Sun, 20 Dec 2026 22:13:50 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "この記事はAIのChatGPT-6.3 Astraに書かれています。 問題の証明もChatGPTによるものです。 別の視点から問題を考えたりするために、GoogleのAIモード(中身は多分Gemini?)も使用しています。 この記事に出ている「ϟ数(いなずま数)」の初期案のみ僕(人間)が出したものです。 AIに指示を出したりしている僕は数学の知識がほとんどないです。 もし、AIによる証明が間違っていることや、証明の抜け、関連する先行研究などに気づいた方がいたら、教えてもらえるとうれしいです。 第三者による査読や形式証明はまだ行われていません。 この記事、証明によって数学界に貢献できれば幸...",
+      "category": "開発・技術",
+      "title_ja": "数学の未解決問題「ザレンバ予想」に挑む：自作概念とAIによるアプローチ",
+      "points": [
+        "数学の専門知識を持たない著者が、ChatGPTなどのAIを活用して「ザレンバ予想」の証明に挑んだ検証記事。",
+        "人間が「ϟ数（いなずま数）」という初期着想を提供し、AIが数式展開や証明の大部分を担当した。",
+        "専門知識がない個人でも、AIを相棒にすることで高度な学術・数学的探求を行える可能性を示している。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "AI 時代、勉強にやる気が出ないあなたへ",
+      "url": "https://zenn.dev/kubell/articles/771f51dae74c55",
+      "published": "Sun, 20 Dec 2026 22:00:07 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AI が実装を代わりにやるようになっても、AI をうまく使うための勉強からは逃げられない 合わない勉強法を AI で効率化しても、つまらなさが大きくなるだけで続かない 先に自分が楽しいと思える勉強法を見つけ、それを AI で効率化するのが良い この記事は kubell Advent Calendar 2026 の 21 日目の記事です。 初めまして、認証チームの古川です。 いきなりですが皆様、勉強はお好きですか？ 正直、私はあまり好きではないです。一方で、（当たり前ですが！）勉強は必要だと考えています。AI に聞けばなんでも教えてくれる時代、人間が知識を蓄えておく必要性とハードルは下がっ...",
+      "category": "開発・技術",
+      "title_ja": "AI時代における学習法の再構築：やる気を引き出す効率化術",
+      "points": [
+        "AIがコード実装を代行する時代における「人間の学び」のモチベーションと効率化に関する考察が公開された。",
+        "合わない勉強法をAIで効率化しても長続きしないため、まず楽しさを見出しそれをAIでブーストする手法を提案。",
+        "エンジニアの知識習得のハードルが下がる中、主体的な学習戦略の重要性が増している。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "主は与え、主は奪う——そしてコーディングは完全にAIのものになった",
+      "url": "https://qiita.com/Aoi1215/items/d349deef8446ea72f84a",
+      "published": "2026-12-21T08:55:05+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "主は与え、主は奪う。 （日本聖書協会『聖書 新共同訳』ヨブ記1章21節） ヨブは、富と十人の子を、たった一日ですべて失いました。 与えたのも主なら、奪ったのも主である。彼はそう受け止めたのです。 同様に、神は我々にプログラミング言語を与えました。 我々はその言語でAIを...",
+      "category": "開発・技術",
+      "title_ja": "コーディングの主導権が完全にAIへ移行した時代を迎えて",
+      "points": [
+        "ソフトウェア開発におけるプログラミングの主役が人間からAIへと完全に変化した現状を綴った記事。",
+        "人間が手動でコードを記述する時代から、AIに目的を与えて生成させる時代への構造的シフトが背景にある。",
+        "エンジニアに求められる役割が「コードを書くこと」から「AIの出力を指揮・評価すること」へ変容している。"
+      ],
+      "importance": 4
+    }
+  ]
+}
