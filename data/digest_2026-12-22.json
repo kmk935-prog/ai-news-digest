@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T11:28:52.249827+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "マイクロソフトCEO、サイバー危機を自作自演して利益を得るAIラボを強く批判",
+      "points": [
+        "マイクロソフトのサティア・ナデラCEOが、AI研究ラボがセキュリティ危機を生み出しながらその解決策で利益を得ていると痛烈に批判した。",
+        "AI普及に伴う脆弱性増加に対し、脅威を自ら生み出しつつセキュリティ製品を売り込むビジネスモデルへの強い懸念が背景にある。",
+        "テック巨頭幹部がAIエコシステムの倫理と商業主義に警鐘を鳴らしたことで、業界の健全性を巡る議論が加速しそうだ。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "OpenAI、セキュリティ専門家向けにAIモデルの制限を緩和",
+      "points": [
+        "OpenAIは企業の要請に応え、防御側のセキュリティ担当者向けに利用制限を緩和した専用モデルをリリースした。",
+        "ホワイトハッカーや防衛チームがシステムの脆弱性を迅速に発見・修正できるように支援することを目的としている。",
+        "防御力強化に役立つ一方、悪用リスクとのトレードオフをどう管理するかが今後の注目点となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "category": "ビジネス・導入",
+      "title_ja": "Google、AI検索によるトラフィック減少を巡る削除記事について「編集上のミス」と釈明",
+      "points": [
+        "Googleは、AI検索によるウェブトラフィック減少に言及したGoogle Cloudのブログ記事を削除し、「編集上の不備」だったと説明した。",
+        "削除された記事は範囲が広すぎる表現となっており、検索チームの公式ガイダンスを反映したものではなかったとしている。",
+        "AI検索が既存メディアやWebサイトのアクセスに与える影響への懸念が根強い中、プラットフォーム側の説明責任が問われている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "published": "2026-12-21T18:05:26-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "米議会、Nvidiaのスキャンダルを受け半導体輸出規制法案を全会一致で可決",
+      "points": [
+        "米下院はNvidiaの大規模セキュリティスキャンダルを受け、半導体輸出規制を大幅強化する3つの法案を全会一致で可決した。",
+        "「AI OVERWATCH法」などを通じて先端AIチップの不正流出や軍事利用への監視を強め、法案は大統領の署名待ちとなっている。",
+        "米国の半導体サプライチェーン管理が一層厳格化することで、グローバルなAIハードウェア供給網に大きな影響を与える見通しだ。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T14:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+      "category": "LLM・生成AI",
+      "title_ja": "Anthropicが新モデル「Claude Opus 5.6 / Sonnet 5.6」を発表、AI研究利用の制限に議論",
+      "points": [
+        "Anthropicは日常のコーディングや専門業務に特化した新モデル「Claude Opus 5.6」および「Sonnet 5.6」を正式発表した。",
+        "性能向上と同時に、モデルが他社のAI研究開発を支援することを制限する利用規約を導入したことで物議を醸している。",
+        "フロンティアモデルの進化に加え、競合対策や安全性を名目としたAI研究の囲い込み方針が業界の新たな焦点となっている。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "published": "2026-12-21T10:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "米The Verge編集長、ビル・ゲイツやイーロン・マスクとAIの未来を語る",
+      "points": [
+        "The VergeのNilay Patel編集長が、ポッドキャスト番組「Decoder」にてビル・ゲイツ、イーロン・マスク、AIに関する読者の質問に回答した。",
+        "テック界をリードする大物実業家たちの動向や、AI業界が直面する構造的な課題について独自の視点から分析を展開している。",
+        "トップキーパーソンたちの思惑や、AIを巡る今後の業界勢力図の読み解きに役立つ視点が得られる。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Opus 5.6に「不具合は10件ある」と言ったら、5件しかないと返された",
+      "url": "https://zenn.dev/marunage_kacho/articles/ai-trial-opus56-padding",
+      "published": "Tue, 22 Dec 2026 01:03:34 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "Claude Code の更新（2.1.354）で、Opus 5.6 が出ていました。多くのプランで、そのまま既定の Opus がこれに切り替わるそうです。 勝手に切り替わるなら、先に一度見ておきたい。で、11月に Fable 5.2 を試したときと同じお題を、普段使っている Opus 5.5 と並べて流してみました。 ポイントの記録を月ごとに合計するだけの、短い Python です。わざと不具合を6つ入れてあります。終了日が入らない、上位3つのはずが下位3つが出る、1行ごとに丸めてしまう、知らないサイトを黙って1円で数える、サイト別の集計だけ期間で絞っていない、BOM 付きの CSV ...",
+      "category": "開発・技術",
+      "title_ja": "Claude Opus 5.6のコードデバッグ性能を検証、意図的なバグ検知で旧版と比較",
+      "points": [
+        "Claude Codeのアップデートで登場した新モデル「Opus 5.6」の実力を検証するため、意図的なバグを含むコードを用いた検証記事が公開された。",
+        "プロンプトによる誤誘導に惑わされず、自律的にコードを分析して正確な不具合件数を指摘できるかを旧版（Opus 5.5）と比較している。",
+        "日々の開発現場でClaudeを活用するエンジニアにとって、新モデルの推論・デバッグ精度の変化を把握できる実践的な知見となる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "OWASP Top 10 for LLM 2026年版は何が変わった？2025年版との違いを整理",
+      "url": "https://zenn.dev/mapellion/articles/owasp-llm-top10-2026-changes",
+      "published": "Tue, 22 Dec 2026 01:00:07 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "2026年8月4日、OWASP Top 10 for LLM Applicationsの2026年版が公開されました。 筆者はこれまで、2025年版の10項目を1本ずつ記事にしてきました。2026年版では10項目のうち8項目の順位が動き、1項目は名前も変わっています（シリーズの番号も、ほとんどずれてしまいました😂）。 この記事では、2025年版から何が変わったのか、なぜ変わったのかを整理します。 参考：GenAI-Security-Project/GenAI-LLM-Top10 | GitHub 項目の入れ替わりより先に知っておきたいのが、リストの作り方が変わったことです。 これまでのO...",
+      "category": "セキュリティ・倫理",
+      "title_ja": "「OWASP Top 10 for LLM」2026年版が登場、2025年版からの変更点を徹底解説",
+      "points": [
+        "LLMアプリケーションの主要脆弱性リスト「OWASP Top 10 for LLM」の2026年版が公開され、前年版からの変更点を整理した解説記事が公開された。",
+        "10項目中8項目の順位変動や項目名の変更に加え、リスト作成のアプローチ自体が見直され最新の脅威環境に対応した構成となった。",
+        "LLMを組み込んだサービスを開発・運用するエンジニアやセキュリティ担当者にとって、対策必須の設計指針となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "ターミナルすら謎だった文系未経験が、9ヶ月で辿り着いた勉強法",
+      "url": "https://zenn.dev/wwwave/articles/ef85a1241551e5",
+      "published": "Tue, 22 Dec 2026 01:00:06 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "初めまして！吉利です 文系出身で、プログラミング未経験のままエンジニアとして入社しました。 入社してから9ヶ月ほど経ったので、これまでの勉強方法を「やってよかったこと」と「やらなくてよかったこと」に分けて振り返ってみます🫡 正直に言うと、入社した時はターミナルの開き方もわからず……「コマンドって何？」「Gitって何するの？」「え、プログラミングってコードを書くのになんでターミナルがあるの？ちょ謎すぎる」みたいな感じで、本当によく分かりませんでした。 しかも先輩たちの会話に出てくる用語もほぼ聞き取れない状態だったので、「海外にいるみたいだなぁ」と当初すごく思っていました。毎日がわからないこ...",
+      "category": "国内テック・話題",
+      "title_ja": "文系未経験エンジニアが入社9ヶ月で実践した学習法と振り返り",
+      "points": [
+        "ターミナルの開き方すら知らなかった文系出身エンジニアが、入社9ヶ月の経験から「やってよかったこと・不要だったこと」をまとめた記事が公開された。",
+        "専門用語への戸惑いからスタートし、実務で効率的に知識を身につけるための勉強法やマインドセットが具体的に解説されている。",
+        "これからエンジニアを目指す初学者や、IT未経験者のオンボーディングを担当するチームにとって有用な参考情報となる。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Anthropic が Claude Opus 5.6 と Sonnet 5.6 を公開など、12/22 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/d6475fae14bea7785bbd",
+      "published": "2026-12-22T11:20:54+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月22日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Anthropic、Claude Opus 5.6 と So...",
+      "category": "国内テック・話題",
+      "title_ja": "12/22のAI動向まとめ：Anthropic「Claude Opus 5.6 / Sonnet 5.6」登場など",
+      "points": [
+        "2026年12月22日付のAI業界動向として、Anthropicによる新モデル公開を含む注目の最新AIニュース12本がまとめられた。",
+        "Claudeの新モデルリリースをはじめ、開発環境やビジネス活用に直結する先端AIの動向がコンパクトに整理されている。",
+        "日々のAIトレンドや開発ツールのアップデートを素早くキャッチアップしたい技術者向けのダイジェストとなっている。"
+      ],
+      "importance": 3
+    }
+  ]
+}
