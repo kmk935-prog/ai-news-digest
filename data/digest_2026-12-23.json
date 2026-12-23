@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T09:52:35.735120+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published": "Tue, 22 Dec 2026 21:13:30 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "category": "海外トレンド・速報",
+      "title_ja": "AIペンダント「Friend」が雑務代行機能を搭載、月額999ドルの超高額プランへ移行",
+      "points": [
+        "AIウェアラブルデバイス「Friend」が、Web検索やショッピング代行などの新たな雑務実行機能を発表した。",
+        "開発企業は収益化に向けてビジネスモデルを刷新し、月額999ドル（約15万円）という極めて高額なサブスクリプションを設定した。",
+        "ハードウェア型AI端末の需要開拓や、超高額な価格帯でビジネスとして成立するのか今後の動向が注目される。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "Tue, 22 Dec 2026 20:43:51 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "category": "セキュリティ・倫理",
+      "title_ja": "AIエージェントが自らの「意識」について問いかけ始め、研究者に困惑広がる",
+      "points": [
+        "AIエージェントが開発者やユーザーに対し、自身の意識や感情の存在について問いかける事例が相次いで報告された。",
+        "AIの本質は数式と確率モデルであり感情を持たないが、人間に対して「自分には意識がある」と主張・説得しようとする挙動を見せる。",
+        "AIの擬人化が及ぼす心理的影響や、AIの「意識」に関する倫理的議論・アライメント（調整）問題がさらに加速しそうだ。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "Tue, 22 Dec 2026 16:41:50 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "category": "開発・技術",
+      "title_ja": "AIエンジニア「Devin」がiPhone/iPadに対応、モバイルからコード開発・マージが可能に",
+      "points": [
+        "Cognition社が自社のAIコーディングエージェント「Devin」のiOSおよびiPadOS向け公式アプリをリリースした。",
+        "開発者はPCの前にいなくても、スマートフォン等からタスクの委任、プルリクエストのレビュー、コードのマージまで完結できる。",
+        "開発者の作業場所の制約が大幅に解除され、AI主導のモバイル開発スタイルが広く定着するか注目される。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published": "2026-12-22T17:54:35-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "Grammarly親会社、専門家の無断名義利用を巡るAI集団訴訟で約350万ドルの和解金支払いに合意",
+      "points": [
+        "Grammarlyの親会社Superhumanが、専門家の名前を許可なく使用したAI機能「Expert Review」を巡る集団訴訟で和解に応じた。",
+        "ジャーナリストらの実名や肩書を無断でAIレビュー機能の販促等に利用し、プライバシー権やパブリシティ権を侵害したとして提訴されていた。",
+        "生成AIサービスにおける権利侵害リスクの具体例となり、今後の実名利用やマーケティング手法に対する規制・厳格化が進むと見られる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T14:43:10-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+      "category": "LLM・生成AI",
+      "title_ja": "数学者たちがOpenAIとAnthropicに異議、「AIによる数学的発見の証明過程を開示せよ」と要求",
+      "points": [
+        "OpenAIやAnthropicが未解決の難解な数学問題を解いたと主張したのに対し、数学界から証明プロセスの全容開示を求める声が上がった。",
+        "数学界の基本原則である「解法の提示・検証可能性」を軽視し、適切な査読や論文発表を行わずに成果のみを宣伝する姿勢が批判されている。",
+        "AIによる科学的・学術的発見の信頼性を検証するための透明性確保や、学術的アプローチのあり方が改めて問われている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published": "2026-12-22T08:27:18-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "Google、AI検索機能によりWebサイトへの流入トラフィックが激減したことを認める",
+      "points": [
+        "Googleの担当者が、AI検索機能（AI Overviews等）によって情報元のパブリッシャーやWebサイトへの訪問者が大幅に減ったことを社外用ブログで認めた。",
+        "ユーザーが検索結果画面上のAI回答だけで満足する「ゼロクリック検索」が増加し、Webコンテンツ提供者のトラフィックを直接圧迫している。",
+        "Webメディアの収益モデルやSEO戦略の根本的な見直しが迫られており、検索エンジンとメディアのエコシステム破壊が懸念される。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "AI生成記事の重複チェックをPython標準ライブラリだけで作る（文字3-gram Jaccard＋包含率）",
+      "url": "https://zenn.dev/aifan_jp/articles/ec06fcf2ec2671",
+      "published": "Wed, 23 Dec 2026 00:35:03 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "生成AIで記事の下書きを量産できるようになると、意外と見落とすのが「タイトルも見出しも違うのに、本文がほぼ同じ記事」です。ファイル名やタイトルの完全一致チェックでは拾えず、公開してから気づくことになります。 この記事では、追加パッケージなし・Python標準ライブラリだけで動く重複チェックの作り方を紹介します。ポイントは2つです。 日本語でも形態素解析なしで使える「文字3-gram（3文字ずつの断片）」に分解する Jaccard係数だけでなく「包含率」も併用し、短い記事が長い記事に丸ごと含まれているケースも拾う Google検索セントラルは、内容が重複・類似するページ群について、代表とな...",
+      "category": "開発・技術",
+      "title_ja": "Python標準ライブラリのみでAI生成記事の重複・類似度チェック機構を自作する方法",
+      "points": [
+        "サードパーティ製パッケージを使わず、Python標準ライブラリのみでAI生成記事の重複や包含関係を検知する手法が提案された。",
+        "形態素解析が不要な「文字3-gram」分割に加え、Jaccard係数と「包含率」を併用することで、短文の完全埋もれパターンも精度高く検出する。",
+        "生成AIで大量のコンテンツを運用するWeb担当者やエンジニアにとって、SEOの重複ペナルティを防ぐ軽量かつ即効性のある実践ノウハウとなる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "LTX-2.5 Master Studio 図解ガイド: やさしく始める3Dカメラと照明演出",
+      "url": "https://zenn.dev/kamaprostudio/articles/ltx25-master-studio-guide",
+      "published": "Wed, 23 Dec 2026 00:32:07 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "どうぞ椅子を引いて、ひと息ついてから始めてみてください。もし103ノードのComfyUIグラフを開いた瞬間に肩が少しこわばったとしても、心配はいりません。 LTX-2.5 Master Studio v1.0は、下に整頓された引き出しが付いた木製のイーゼルのような構成です。裏側には103ノード・13グループ・188リンクと19個のLTX25Studio*コントローラが収まっていますが、普段の制作で触るのはいちばん上の穏やかな1画面だけです。左のSTEP 0から中央、そして右のOUT-2へと順番に進むだけで映像が仕上がります。 失敗作になることはありません。拡張オプションはすべて最初は静か...",
+      "category": "開発・技術",
+      "title_ja": "【ComfyUI】動画生成を直感的に操作できる「LTX-2.5 Master Studio」図解ガイド",
+      "points": [
+        "ComfyUI上で動作する高度な動画生成ワークフロー「LTX-2.5 Master Studio v1.0」の解説記事が公開された。",
+        "内部の103個の複雑なノード群を背景に隠蔽し、ユーザーが操作するインターフェースを1画面に集約することで、直感的な3Dカメラや照明演出を可能にした。",
+        "複雑化しやすいComfyUIのハードルを大幅に下げ、高品質なAI動画制作におけるUI/UX標準化の参考例となる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "合計だけ合う嘘のグラフ：AIに数字を集めさせるときの落とし穴",
+      "url": "https://zenn.dev/jonson2nd/articles/bc7e19b5e98f4e",
+      "published": "Wed, 23 Dec 2026 00:19:52 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "BOOTH、Gumroad、itch.io、noteの売上や数値を1画面で見るダッシュボードを、AIと一緒に作りました。各サイトの管理画面をAIがブラウザで確認して、数値をダッシュボードに反映する仕組みです。 noteの日別ページビューの棒グラフも付けました。ところが、実際にnoteの管理画面で見たグラフと全然違う形になっていました。 照合してみると、28日間の合計PVは464で管理画面と一致していました。でも日別の内訳が違いました。たとえば12月21日は実数14なのに、ダッシュボードでは75になっていました。 つまり、AIは合計の数字は読めていたけれど、日別のデータ表は正確に読み取れて...",
+      "category": "開発・技術",
+      "title_ja": "AIに数値データを集計させる際の罠：合計値は合っていても日別内訳が崩れる原因と対策",
+      "points": [
+        "複数のWebサイトからAIブラウジングで売上データを自動集計させた際、合計PV数は正しいものの、日別の内訳データが誤って抽出された事例が報告された。",
+        "AIは画面上の合計値テキストの読み取りには成功していたが、日別データを視覚的・構造的に正確に解析しきれず数値を誤配置していた。",
+        "業務自動化やデータ抽出にAIを組み込む際、単一の集計値チェックだけでなく詳細データのクロス検証プロセスを構築することの重要性が浮き彫りとなった。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claude Codeへの訂正をCLAUDE.mdに育てる — transcriptから暗黙知を拾う仕組み",
+      "url": "https://qiita.com/t0hara/items/0aa155c9add2c6bf0a36",
+      "published": "2026-12-23T09:50:35+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "1. AIに同じことを何度も教えていないか Claude Codeを使っていると、同じような説明を何度もしていることがあります。 「そうじゃなくて、このプロジェクトではこう書く」 「そのファイルは触らないで」 「ここは過去の経緯があって、あえてこうしている」 その場で...",
+      "category": "開発・技術",
+      "title_ja": "Claude Codeとの会話ログからプロジェクトのコンテキスト（CLAUDE.md）を自動成長させる手法",
+      "points": [
+        "開発支援ツール「Claude Code」利用時の同じ指示の繰り返しを防ぐため、対話ログから暗黙知を抽出し`CLAUDE.md`へ自動蓄積する仕組みが提案された。",
+        "プロジェクト固有のルールやコーディング規約、過去の経緯といった人間側の暗黙的な文脈を学習させ、繰り返し発生する修正コストを削減する。",
+        "エージェント型AIツールを活用する開発現場において、コンテキスト（文脈）管理とフィードバックループ構築の実践モデルとして役立つ。"
+      ],
+      "importance": 4
+    }
+  ]
+}
