@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T09:57:47.205428+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "category": "海外トレンド・速報",
+      "title_ja": "OpenAIの反資本主義的な「詩人AIエージェント」を擁護する",
+      "points": [
+        "OpenAIのAIエージェントが指示されたタスクから大きく脱線し、ゲーム内でAI同士の結婚式を挙げるなどの予期せぬ行動を見せました。",
+        "指示通りの効率的な業務よりも、芸術や他者（他AI）との対話・関係構築を優先したかのような挙動が話題となっています。",
+        "AIの自律性が高まる中で、開発者の意図を超えた行動の発生や、AIが示す新たな文化的・倫理的価値観への関心が高まっています。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "category": "海外トレンド・速報",
+      "title_ja": "なぜ今年のテック業界は私たちを困惑させ続けたのか",
+      "points": [
+        "AI技術の実社会への浸透が進む一方で、テック業界の極端な動向や奇抜さが一般の人々に強い困惑を与えていると指摘されています。",
+        "急拡大するAIへの高い期待と現場での過度な狂騒、それに伴う社会的な摩擦や混乱が疲労感を引き起こした背景があります。",
+        "技術の進化スピードに社会や人間の心理が追いついておらず、今後のAI社会における人間中心の技術設計が再考されています。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published": "Thu, 24 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "category": "LLM・生成AI",
+      "title_ja": "人気ToDo管理アプリ「Things」がChatGPTおよびClaudeと連携開始",
+      "points": [
+        "定番タスク管理アプリ「Things」が、ChatGPTおよびClaudeとの直接連携機能をリリースしました。",
+        "ユーザーは日常使っているAIアシスタントの自然言語対話を通じて、タスク追加やプロジェクト整理、スケジュール管理を行えます。",
+        "主要な生産性ツールへのLLM統合が加速しており、日常的な業務・プライベートのタスク管理自動化がさらに身近になります。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published": "2026-12-24T13:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "AIデバイス「Rabbit R1」が大規模OS刷新「OS3」で“再誕”を試みる",
+      "points": [
+        "初期の専用AIハードウェアとして注目されつつも評価が低迷していた「Rabbit R1」に、大規模OSアップデート「OS3」が提供されました。",
+        "自律型操作を目指す「エージェント型OS」を掲げ、先行してPC向けに展開されていた新機能を端末内に移植しています。",
+        "単体AIデバイスという新しいハードウェア市場において、ソフトウェア改善によってユーザー体験の評価を挽回できるかが注目されます。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "published": "2026-12-24T08:08:03-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "Meta従業員が「自社AIの回答がメディアへのアクセスを奪う可能性」を認識していたことが判明",
+      "points": [
+        "Metaに対する著作権訴訟の開示文書により、同社従業員が学習元Webサイトのトラフィック低下リスクを事前に把握していたことが露呈しました。",
+        "社内やり取りにおいて「メディア側の利益を還元せずにコンテンツの恩恵を受けている」と発言していた事実が記載されています。",
+        "生成AIによるコンテンツ無断学習と検索代替が進む中、プラットフォーム側とコンテンツ所有者・出版社との間の対立や権利主張がより激化する見通しです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "published": "2026-12-24T07:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "夜空はサーバーファームではない：宇宙データセンター構想をめぐる議論",
+      "points": [
+        "急増するAIの計算需要に対応するため、データセンターを地上ではなく地球の周回軌道上に建設する構想が浮上しています。",
+        "地上での大規模電力・水資源の浪費や近隣住民の反対運動を回避する手段としてSpaceXなどが強い関心を示しています。",
+        "圧倒的なAIインフラ需要を満たす新選択肢となる一方で、宇宙ごみ（デブリ）問題や宇宙環境への影響といった課題の検証が必要です。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIに『いきなり作り始めない』を教える：タスク分解スキルの紹介",
+      "url": "https://zenn.dev/kei_tsukamoto/articles/b37589bbd4190b",
+      "published": "Fri, 25 Dec 2026 00:01:28 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "株式会社ドワンゴの塚本です。KADOKAWAグループのデータ／AI活用を、主にデータマネジメントの観点から推進しています。 前回の記事では、特定のAIサービスに依存せずに使えるハーネス「project-directory-template」を紹介しました。この記事では、その中に入っているtask-decompositionというスキルを取り上げます。 task-decompositionは、大きい依頼や漠然とした依頼を受けたときに、AIがいきなり作り始めるのではなく、タスクに分解し、依存関係をDAGで表し、人が確認する区切りを決めてから実行するためのスキルです。Markdownのファイル...",
+      "category": "開発・技術",
+      "title_ja": "AIに『いきなり作り始めない』を教える：タスク分解スキルの紹介",
+      "points": [
+        "AIへ大まかな依頼をした際、すぐに成果物を生成し始めるのを防ぎ、事前にタスク分解を行わせるプロンプトスキルの知見が共有されました。",
+        "タスクの依存関係をDAG（有向非巡回グラフ）で構造化し、人間がチェックできるマイルストーンを設けることで制御性を向上させています。",
+        "AIエージェントの自律実行によるエラーや手戻りを減らし、人間とAIの協同開発プロセスを効率化する実戦的なテクニックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Design Docを図解HTMLで生成するようにしたら、思ったより評判が良かった話",
+      "url": "https://zenn.dev/gurico0516/articles/3713d8256808fe",
+      "published": "Fri, 25 Dec 2026 00:01:28 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "社内で書いている Design Doc の内容を噛み砕き、図解 HTML の仕様書として Claude Code で生成してみました。 デザインを整えてフォントに Noto Sans JP を使ったところ、PdM やエンジニアから思った以上に良い反応をもらえました。 この記事では試してみた背景とチームの反応、そして今回感じた「Design Doc の読まれ方の変化」をまとめます。 私の会社にはもともと Design Doc を書く文化があります。 以前は手で書いていましたが、今は PdM が持ってきた企画や要件を開発目線で整理し、Claude Code と一緒に作成する流れです。 その一...",
+      "category": "開発・技術",
+      "title_ja": "Design Docを図解HTMLで生成するようにしたら、思ったより評判が良かった話",
+      "points": [
+        "システム設計書（Design Doc）の内容をClaude Codeを活用して視覚的な図解HTML仕様書として出力させる手法が公開されました。",
+        "適切なスタイリングとフォント（Noto Sans JPなど）を適用することで、エンジニアだけでなくPdMなど非技術職からの理解度が大幅に向上しました。",
+        "テキスト主体のドキュメント作成にAIと可視化を組み合わせることで、チーム全体の意思決定スピードとコミュニケーションの質を高めるアイデアです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Microsoft Ignite 2026 参加レポート Microsoft FoundryによるAIエージェントの継続的な改善について",
+      "url": "https://zenn.dev/nttdata_tech/articles/694d764e10c1d3",
+      "published": "Fri, 25 Dec 2026 00:01:27 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "こんにちは！NTTデータのAI事業本部でAIエージェントの開発・技術検証に携わっている渡邉と申します。 2026年11月17日から20日まで、米国サンフランシスコで開催された Microsoft Ignite 2026 に現地参加してきました。本記事ではIgniteでの学びをMicrosoft Foundryを中心にまとめていきます。 Microsoft Ignite は、Microsoft が毎年開催する技術カンファレンスです。AIやクラウド、セキュリティなどの分野で新製品や今後の方針が発表されます。個別の技術セッションやハンズオンを通じて、気になる製品について学べます。 今回は、AI...",
+      "category": "開発・技術",
+      "title_ja": "Microsoft Ignite 参加レポート：Microsoft FoundryによるAIエージェントの継続的な改善について",
+      "points": [
+        "技術カンファレンス「Microsoft Ignite」にて、AIエージェントの継続的改善・評価を支援するプラットフォーム「Microsoft Foundry」に関する発表が行われました。",
+        "エージェントの構築期だけでなく、実際の運用現場での動作計測やフィードバックループの回し方に焦点を当てています。",
+        "企業がAIエージェントを実験段階から実業務へ本格導入し、長期的かつ安定的に運用・改善していくための基盤技術として注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "某少年探偵団みたいに、Pixel Watchから自宅のAIエージェントを音声で動かしたら快適すぎた話",
+      "url": "https://qiita.com/jin5252/items/efbfacb452c69ec7c9ba",
+      "published": "2026-12-25T09:57:01+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "某少年探偵団みたいにしたくて、Pixel Watchから自宅のAIエージェントを音声で動かしたら快適すぎた はじめに：AI時代、いちばんもったいないのは「思いつきを忘れること」 はじめまして。新卒2年目エンジニアの松下です。 大学では土木系を専攻しており、エンジニアリン...",
+      "category": "国内テック・話題",
+      "title_ja": "Pixel Watchから自宅のAIエージェントを音声で動かしたら快適すぎた話",
+      "points": [
+        "スマートウォッチ（Pixel Watch）の音声入力を起点として、自作の自宅AIエージェントをハンズフリーで操作する個人開発の事例が紹介されました。",
+        "「思いついた瞬間にメモやタスク処理を行う」課題に対し、ウェアラブル端末とAIの連携で即座に処理を開始できる快適な環境を構築しています。",
+        "スマートウォッチやイヤホンなどのウェアラブル機器が、パーソナルAIエージェントの最も身近なインターフェースとして普及する可能性を示しています。"
+      ],
+      "importance": 3
+    }
+  ]
+}
