@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T10:43:46.697046+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】We dug, we pestered, we published: our favorite scoops of 2026",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】XPeng CEO says humanoid robots could become more profitable than its cars",
+      "points": [
+        "海外メディア「TechCrunch AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T17:44:41-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published": "2026-12-29T08:57:14-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】PlayStation has been training AI on your personal data for months",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published": "2026-12-29T08:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "【海外速報】Claude’s office suite is a logical step toward workplace slopification",
+      "points": [
+        "海外メディア「The Verge AI」が報じた最新トピック。",
+        "最新のモデル動向やグローバルなAIサービス展開に関するニュースです。",
+        "日本国内のAIエコシステムや開発環境にも波及する可能性があり注目されます。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "話すと、4つのAIが資料を作って、雑念が流れる",
+      "url": "https://zenn.dev/geeknees/articles/177936f9953cfe",
+      "published": "Tue, 29 Dec 2026 15:14:09 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "具体的な話をしていたかと思うと、急に抽象的な話に飛び、そしてまた戻る。自由に話した時、私の話は、たぶん分かりづらいんじゃないかな……そう思うことがありました。考えるときの癖で、具体的な話が得意な人と、抽象的な話が得意な人とでは、同じ話でも受け取り方がズレるんじゃないかなぁと思うことが間々ありました。 話が抽象に飛んだとき、横に図が出ていたらどうだろう。耳だけで聞くより、見ながら聞くほうが伝わるかもしれません。それで、話すとその場でスライドになるアプリを作ってみることにしました。 自分の日記を合成音声で読み上げて、アプリに聞かせたところ。早送りなし と書くと立派な動機があったようですが、始...",
+      "category": "開発・技術",
+      "title_ja": "話すと、4つのAIが資料を作って、雑念が流れる",
+      "points": [
+        "「話すと、4つのAIが資料を作って、雑念が流れる」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Zoom・Google Meetでボット参加なし・録音保存ゼロのリアルタイム音声翻訳環境を作る方法（VB-CABLE活用）",
+      "url": "https://zenn.dev/mandato_dev/articles/f8b5426a2a2f7d",
+      "published": "Tue, 29 Dec 2026 15:02:54 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "海外のクライアントやオフショア開発チームと Zoom・Google Meet・Microsoft Teams でオンライン会議をするとき、既存のAI通訳・議事録ツールの多くは 「サードパーティのAIボットを会議に参加させる」 仕組みになっています。 ただ、日本のB2B案件やNDA（秘密保持契約）が厳しい現場では、以下の3点がそのまま導入の壁になります。 参加者リストにボットが表示される気まずさ・承認待ち 先方がホストの場合、待機室で「AI Translator Botが入室をリクエストしています」と表示された瞬間に断られるケースが少なくありません。 録音データ・文字起こしのサーバー保存リ...",
+      "category": "開発・技術",
+      "title_ja": "Zoom・Google Meetでボット参加なし・録音保存ゼロのリアルタイム音声翻訳環境を作る方法（VB-CABLE活用）",
+      "points": [
+        "「Zoom・Google Meetでボット参加なし・録音保存ゼロのリアルタイム音声翻訳環境を作る方法（VB-CABLE活用）」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "知能と宇宙の同一性 ── 高次元の回転と波、決定論的ゲート、そして「ソロタオマの呼吸」",
+      "url": "https://zenn.dev/moonpour_c/books/ecb907100c6c9d",
+      "published": "Tue, 29 Dec 2026 14:51:24 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "100万ドルの難問「BSD予想」や「Langlands相互律（1,816万行のLean形式検証）」などの現代数学、量子力学、最新AI（Transformer・RoPE・潜在空間）、そしてローカルLLMの決定論的ハーネス設計——。一見バラバラに見えるこれらの領域に共通する「高次元空間での回転と波の干渉・投影」という構造的アナロジーを手がかりに、空海の『声字実相義』『ア字観』へと至る「思考の地図」を描いた無料の本です（※厳密な学術的同一性の証明ではなく、異なる分野の設計図を横断して直感を養うためのメンタルモデル集です）。",
+      "category": "開発・技術",
+      "title_ja": "知能と宇宙の同一性 ── 高次元の回転と波、決定論的ゲート、そして「ソロタオマの呼吸」",
+      "points": [
+        "「知能と宇宙の同一性 ── 高次元の回転と波、決定論的ゲート、そして「ソロタオマの呼吸」」に関する最新ニュース。",
+        "Zenn (AIトピック) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース",
+      "url": "https://qiita.com/xdaily/items/cb6e08a1600d44f21607",
+      "published": "2026-12-30T10:33:05+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月30日更新。今日は 9 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Google、Gemini 4 Hydrogen と Carb...",
+      "category": "開発・技術",
+      "title_ja": "Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース",
+      "points": [
+        "「Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース」に関する最新ニュース。",
+        "Qiita (AIタグ) より配信。記事本文よりトピックを抽出しています。",
+        "AIの最新トレンドや実用化動向として要注目のトピックです。"
+      ],
+      "importance": 4
+    }
+  ]
+}
