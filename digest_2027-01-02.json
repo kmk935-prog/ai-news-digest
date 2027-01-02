@@ -1,0 +1,157 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T10:47:56.850128+09:00",
+  "total_count": 10,
+  "articles": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "Fri, 01 Jan 2027 18:00:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "海外トレンド・速報",
+      "title_ja": "SNSを使い続けながらアルゴリズムの支配からフィードを取り戻す実践テクニック",
+      "points": [
+        "AIによるタイムライン最適化に疲弊したユーザー向けに、フィードの主導権を取り戻す手順を解説する記事が公開された。",
+        "アルゴリズム推薦の無効化、フォロー関係の精査、関心トピックの再設定により、AIによる過剰な介入を抑える手法が示されている。",
+        "SNS断ちをせずにAIキュレーションのノイズを低減し、情報収集ツールとして健全に付き合うための実用的なアプローチとして役立つ。"
+      ],
+      "importance": 2
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "category": "LLM・生成AI",
+      "title_ja": "AIが専門家も困惑する「奇妙な新しい数学」を生み出し始めている",
+      "points": [
+        "最新のAIモデルが、数学の専門家にとっても未知かつ直感に反する論理や解法を自律的に考案し始めていることが報じられた。",
+        "人間が培ってきた体系とは根本的に異なるアプローチで難問を解き明かす現象が確認されており、AI独自の推論能力が注目されている。",
+        "科学的発見の加速が期待される一方で、人間の理解を超えるAIの推論結果をどのように検証・信頼すべきかという新たな課題が浮き彫りになっている。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "published": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "source": "TechCrunch AI",
+      "summary_raw": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "category": "海外トレンド・速報",
+      "title_ja": "「AIの墓場」：期待外れや頓挫に終わったAIプロジェクト・スタートアップの記録",
+      "points": [
+        "鳴り物入りで登場しながらも閉鎖や期待外れに終わったAI製品・スタートアップをまとめた「AIの墓場」リストが公開された。",
+        "Appleの延期続きのSiri刷新やOpenAIの構想の失速など、過熱したバブルの中で実用に結びつかなかった具体例が網羅されている。",
+        "AI市場の淘汰が進む現在、誇大広告（ハイプ）と実需のギャップを冷静に見極め、事業継続性のある技術を選定する教訓となる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T16:08:31-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "人気AI録音機「Plaud」でハッキング被害、会話音声やAI要約データが流出の恐れ",
+      "points": [
+        "AIボイスレコーダーの代表格「Plaud」が不正アクセスを受け、ユーザーの録音音声や文字起こし、要約データが閲覧された可能性があると発表した。",
+        "外部ハッカーが実際にクラウド上のユーザーデータにアクセスしたことが確認されており、機密性の高い会議データ等の漏洩が懸念されている。",
+        "日常的に利用されるAIハードウェアの利便性の裏にある、クラウド保管に伴う重大なセキュリティ・プライバシーリスクを再認識させる事案である。"
+      ],
+      "importance": 5
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "published": "2027-01-01T11:56:47-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "category": "セキュリティ・倫理",
+      "title_ja": "AnthropicがClaudeのチャット件名や位置情報を不正防止企業へ「意図せず」2年以上送信",
+      "points": [
+        "Anthropic社は、Claudeの会話タイトルや位置情報データを外部の不正防止プラットフォーム「Sift」へ誤送信していたと公表した。",
+        "不正対策として不要なデータが2年以上にわたり送信され続けていたことが判明し、同社は該当処理の停止措置を実施した。",
+        "プライバシーや安全性を強みとして掲げてきた同社への信頼に影響を与える可能性があり、生成AI利用企業におけるデータ管理体制の再確認が求められる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "published": "2027-01-01T08:00:00-05:00",
+      "source": "The Verge AI",
+      "summary_raw": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "category": "海外トレンド・速報",
+      "title_ja": "ディープフェイク制限やモデル透明性を義務付け：米国で施行された新たなテック・AI規制法",
+      "points": [
+        "米国複数の州で、ディープフェイク規制やフロンティアAIモデルの透明性確保を義務付ける新法が施行された。",
+        "未成年に対する推薦アルゴリズムの制限やAIデータセンターの電力消費抑制など、多角的な規制枠組みが具体化している。",
+        "AIサービス提供企業にとってコンプライアンス要件が大幅に厳格化し、グローバル展開におけるプロダクト設計に直結する重要な転換点となる。"
+      ],
+      "importance": 4
+    },
+    {
+      "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第5回 ― 引き継げて、誰もが使える。決めた理由を残す",
+      "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-05",
+      "published": "Sat, 02 Jan 2027 01:07:32 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "「なぜ、こうなっているのか」を知っている人が異動したら、そのあと AI に直してもらったとき、大事なものが消えてしまうかもしれません。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、担当者が替わっても続けられることと、誰もが使えることを読みます。全6回で読む動画シリーズの、第5回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。 かっこの中のページは、ガイドブックの下に印刷された番号です。「私の読み方」「私の整理」と書いた所は、資料に書かれている内容ではありません。正確な内容は、...",
+      "category": "開発・技術",
+      "title_ja": "デジタル庁「AI駆動開発実践ガイドブック」解説：引き継ぎと「判断理由の記録」の重要性",
+      "points": [
+        "デジタル庁が公開した「AI駆動開発実践ガイドブック」を読み解き、AI主導の開発現場で意思決定の背景を残す重要性を論じた記事が公開された。",
+        "担当者の交代時にAIへ修正を指示した際、背景情報が失われていると必要なロジックが誤って削除されるリスクに対処する指針を解説している。",
+        "開発組織でAIコーディングツールを活用するにあたり、コードの属人化を防ぎ長期的な保守性を維持するための実践的な知見を提供する。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIの確率を実データで直したら、かえって悪くなった",
+      "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-03-learning-from-records",
+      "published": "Sat, 02 Jan 2027 01:05:28 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "前の記事の最後に、宿題が残りました。 メモからタスクを取り出すアプリで、AIが返した確率を損失表に通して、追加・確認待ち・除くを決めています。ところが、間違って追加したときの損を5分に大きくした損失表では、「0.5で切るだけ」の方法に負けました（116件で、102.5分 対 52分）。原因は、「内容も合っている確率は80%」という、私が置いた仮の値が外れていたことです。実際は、本物のタスク74件のうち72件、97%でした。 仮の値は、どのアプリでも最初は外れています。使いながら、記録で直せるでしょうか。 この記事では、確認の答えを記録として数えて、確率を直す仕組みを書きます。最初の設計は...",
+      "category": "開発・技術",
+      "title_ja": "AIの予測確率を実データで補正したら精度悪化：損失設計の落とし穴と教訓",
+      "points": [
+        "タスク抽出AIの判定確率を実運用ログに基づいて補正したところ、単純なしきい値判定よりも悪化してしまった検証プロセスが共有された。",
+        "初期の仮定確率と実測データの乖離を損失表で調整しようとした結果、かえって誤判定時のコストが増大するメカニズムが詳細に分析されている。",
+        "AIモデルの出力確率をプロダクション環境で較正・適用する際、直感的な調整が招く副作用を避けるための貴重な実践例となっている。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "AIにYouTubeを任せる実験は、最大値ではなく14本の中央値で判定することにした",
+      "url": "https://zenn.dev/kurikinton/articles/9e9ee370eab245",
+      "published": "Sat, 02 Jan 2027 01:00:05 GMT",
+      "source": "Zenn (AIトピック)",
+      "summary_raw": "AIにYouTubeチャンネルの運用を任せたらどうなるか、という実験をしています。ジャンル選びからリサーチ、制作、投稿までを数字のために最適化してよい、という条件で、週4回ショート動画を公開する運用です。12月30日夜に10本目を公開して、目標の14本まであと4本になりました。 今日は動画の中身ではなく、実験の「判定方法」を先に決めた話を書きます。結論は、1本の最大値ではなく、14本の中央値で比べることにした、というものです。 動画投稿は、結果を見てから評価基準を動かしやすい実験です。 たとえば10本目の投稿前確認の時点で、既存9本の視聴回数は 0・73・44・119・63・33・28・...",
+      "category": "開発・技術",
+      "title_ja": "AIによるYouTube自律運用の検証：評価基準を「単発の最大値」から「中央値」にした理由",
+      "points": [
+        "企画から投稿までをAIに委ねるYouTubeチャンネル運用実験において、成果の判定指標を最大再生数ではなく複数本の中央値に定めた事例が紹介された。",
+        "アルゴリズムによる偶発的なバズの影響を排除し、AIによる施策自体の再現性と安定性を客観的に評価するための実験設計が語られている。",
+        "生成AIを用いたマーケティングやコンテンツ自動生成の効果測定において、評価バイアスを防ぐための指標選定として大いに参考になる。"
+      ],
+      "importance": 3
+    },
+    {
+      "title": "Microsoft AIのCEOとVercelのCEOが、2027年予測を15本ずつ出した。見ている未来は近いのに、受け止め方が正反対だった",
+      "url": "https://qiita.com/tkymato/items/b5fb1504a72a4f98582d",
+      "published": "2027-01-02T10:42:18+09:00",
+      "source": "Qiita (AIタグ)",
+      "summary_raw": "Microsoft AIのCEO、Mustafa Suleymanが2026年12月29日に出した「2027年のAI予測」15本を、前の記事で読んだ。 年が明けた2027年1月1日、今度はVercelのCEO、Guillermo Rauchが「2027 predict...",
+      "category": "海外トレンド・速報",
+      "title_ja": "MicrosoftとVercelの両CEOが語る「2027年のAI予測」：見据える未来は近くも解釈は対照的",
+      "points": [
+        "Microsoft AIのCEOムスタファ・スレイマン氏とVercelのCEOギレルモ・ローチ氏がそれぞれ発表した2027年AI予測の比較分析が公開された。",
+        "両者とも同様の技術進化トレンドを見据えながらも、社会変革に対する危機感や開発者プラットフォームのあり方について対照的なスタンスを取っている。",
+        "業界を牽引するトップリーダー2名の視点を複眼的に捉えることで、数年後の開発エコシステムや産業構造の変容を立体的に理解できる。"
+      ],
+      "importance": 4
+    }
+  ]
+}
